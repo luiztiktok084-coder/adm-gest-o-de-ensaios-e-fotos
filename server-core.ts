@@ -312,7 +312,7 @@ async function sendModelosSelectionEmail(data: {
     <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f1f5f9; margin: 0; padding: 24px; color: #1e293b;">
       <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05); border: 1px solid #e2e8f0;">
         <div style="background: linear-gradient(135deg, #1e293b, #0f172a); padding: 24px; color: #ffffff;">
-          <span style="display: inline-block; background-color: #f59e0b; color: #000000; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 8px; border-radius: 6px; margin-bottom: 8px;">Novo Lead / Mostruário</span>
+          <span style="display: inline-block; background-color: #0ea5e9; color: #000000; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 8px; border-radius: 6px; margin-bottom: 8px;">Novo Lead / Mostruário</span>
           <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #ffffff;">Seleção na Página de Modelos</h2>
           <p style="margin: 6px 0 0 0; font-size: 13px; color: #94a3b8;">Um cliente realizou uma seleção de fotos através da galeria de mostruário.</p>
         </div>
@@ -336,7 +336,7 @@ async function sendModelosSelectionEmail(data: {
             <tr>
               <td style="padding: 10px 0; color: #64748b; font-weight: 600; border-bottom: 1px solid #f1f5f9;">Qtd. de Fotos:</td>
               <td style="padding: 10px 0; color: #0f172a; border-bottom: 1px solid #f1f5f9;">
-                <span style="display: inline-block; background-color: #fef3c7; color: #92400e; font-weight: 700; padding: 2px 8px; border-radius: 6px; font-size: 13px;">${data.selectedCount} foto(s)</span>
+                <span style="display: inline-block; background-color: #e0f2fe; color: #075985; font-weight: 700; padding: 2px 8px; border-radius: 6px; font-size: 13px;">${data.selectedCount} foto(s)</span>
               </td>
             </tr>
             <tr>
@@ -466,19 +466,19 @@ async function sendWatermarkReviewEmail(data: {
   let feedbackSectionHtml = '';
   if (photosWithComments.length > 0) {
     feedbackSectionHtml = `
-      <div style="margin-top: 18px; padding: 14px; background-color: #fffbeb; border: 1px solid #fde68a; border-radius: 8px;">
-        <p style="margin: 0 0 12px 0; font-size: 13px; font-weight: 700; color: #92400e; text-transform: uppercase; letter-spacing: 0.5px;">Comentários e Ajustes por Foto (${photosWithComments.length}):</p>
+      <div style="margin-top: 18px; padding: 14px; background-color: #f0f9ff; border: 1px solid #bae6fd; border-radius: 8px;">
+        <p style="margin: 0 0 12px 0; font-size: 13px; font-weight: 700; color: #075985; text-transform: uppercase; letter-spacing: 0.5px;">Comentários e Ajustes por Foto (${photosWithComments.length}):</p>
         ${photosWithComments
           .map(
             (p, idx) => `
-            <div style="margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #fef3c7;">
-              <div style="font-size: 13px; font-weight: 700; color: #78350f; margin-bottom: 3px;">
+            <div style="margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid #e0f2fe;">
+              <div style="font-size: 13px; font-weight: 700; color: #0c4a6e; margin-bottom: 3px;">
                 ${idx + 1}. ${escapeHtml(p.name || `Foto ${idx + 1}`)}
                 <span style="font-size: 11px; font-weight: 600; padding: 2px 6px; border-radius: 4px; margin-left: 6px; background-color: ${p.approved ? '#dcfce7; color: #166534;' : '#fee2e2; color: #991b1b;'}">
                   ${p.approved ? 'Aprovada c/ observação' : 'Ajuste solicitado'}
                 </span>
               </div>
-              <div style="font-size: 13px; color: #451a03; background-color: #ffffff; padding: 8px 10px; border-radius: 6px; border: 1px solid #fde68a; line-height: 1.5;">
+              <div style="font-size: 13px; color: #082f49; background-color: #ffffff; padding: 8px 10px; border-radius: 6px; border: 1px solid #bae6fd; line-height: 1.5;">
                 "${escapeHtml(p.clientFeedback)}"
               </div>
             </div>
@@ -489,7 +489,7 @@ async function sendWatermarkReviewEmail(data: {
     `;
   } else if (!isApproved) {
     feedbackSectionHtml = `
-      <div style="margin-top: 16px; padding: 12px; background-color: #fff7ed; border: 1px solid #fed7aa; border-radius: 8px; font-size: 13px; color: #9a3412;">
+      <div style="margin-top: 16px; padding: 12px; background-color: #f0f9ff; border: 1px solid #bae6fd; border-radius: 8px; font-size: 13px; color: #075985;">
         O cliente marcou ajustes solicitados sem comentários específicos em texto.
       </div>
     `;
@@ -507,8 +507,8 @@ async function sendWatermarkReviewEmail(data: {
     <head><meta charset="utf-8" /></head>
     <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f1f5f9; margin: 0; padding: 24px; color: #1e293b;">
       <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05); border: 1px solid #e2e8f0;">
-        <div style="background: linear-gradient(135deg, ${isApproved ? '#14532d, #052e16' : '#7c2d12, #431407'}); padding: 24px; color: #ffffff;">
-          <span style="display: inline-block; background-color: ${isApproved ? '#22c55e' : '#f97316'}; color: #ffffff; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 8px; border-radius: 6px; margin-bottom: 8px;">Revisão de Fotos</span>
+        <div style="background: linear-gradient(135deg, ${isApproved ? '#14532d, #052e16' : '#0c4a6e, #082f49'}); padding: 24px; color: #ffffff;">
+          <span style="display: inline-block; background-color: ${isApproved ? '#22c55e' : '#0ea5e9'}; color: #ffffff; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; padding: 3px 8px; border-radius: 6px; margin-bottom: 8px;">Revisão de Fotos</span>
           <h2 style="margin: 0; font-size: 20px; font-weight: 700; color: #ffffff;">${isApproved ? 'Fotos com Marca d\'Água Aprovadas' : 'Ajustes Solicitados pelo Cliente'}</h2>
           <p style="margin: 6px 0 0 0; font-size: 13px; color: #cbd5e1;">${isApproved ? 'O cliente aprovou as fotos com marca d\'água.' : 'O cliente revisou a galeria com marca d\'água e solicitou ajustes.'}</p>
         </div>
@@ -528,7 +528,7 @@ async function sendWatermarkReviewEmail(data: {
             <tr>
               <td style="padding: 10px 0; color: #64748b; font-weight: 600;">Status da Aprovação:</td>
               <td style="padding: 10px 0; color: #0f172a;">
-                <span style="display: inline-block; background-color: ${isApproved ? '#dcfce7; color: #15803d;' : '#ffedd5; color: #c2410c;'} font-weight: 800; padding: 4px 10px; border-radius: 6px; font-size: 13px;">
+                <span style="display: inline-block; background-color: ${isApproved ? '#dcfce7; color: #15803d;' : '#e0f2fe; color: #0369a1;'} font-weight: 800; padding: 4px 10px; border-radius: 6px; font-size: 13px;">
                   ${isApproved ? '✓ Aprovado' : '⚠ Ajustes solicitados'}
                 </span>
               </td>

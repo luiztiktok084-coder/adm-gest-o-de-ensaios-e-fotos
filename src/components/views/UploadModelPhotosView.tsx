@@ -320,7 +320,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
       <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl shadow-2xs overflow-hidden">
         <div className="px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 flex items-center justify-between">
           <h2 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-            <UploadCloud className="w-4 h-4 text-amber-600" />
+            <UploadCloud className="w-4 h-4 text-sky-600" />
             Cadastrar Nova Foto Modelo
           </h2>
           <span className="text-xs text-zinc-500 dark:text-zinc-400">
@@ -340,11 +340,11 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
               <div
                 onDrop={handleDrop}
                 onDragOver={handleDragOver}
-                className="relative border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-amber-500 dark:hover:border-amber-500 rounded-2xl p-6 text-center bg-zinc-50/50 dark:bg-zinc-800/30 transition-all flex flex-col items-center justify-center min-h-[220px]"
+                className="relative border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-sky-500 dark:hover:border-sky-500 rounded-2xl p-6 text-center bg-zinc-50/50 dark:bg-zinc-800/30 transition-all flex flex-col items-center justify-center min-h-[220px]"
               >
                 {isCompressing ? (
                   <div className="flex flex-col items-center justify-center gap-2 py-8">
-                    <Loader2 className="w-8 h-8 text-amber-600 animate-spin" />
+                    <Loader2 className="w-8 h-8 text-sky-600 animate-spin" />
                     <p className="text-xs font-medium text-zinc-600 dark:text-zinc-400">
                       Otimizando e preparando imagem...
                     </p>
@@ -359,7 +359,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                       />
                     </div>
                     <div className="flex items-center justify-center gap-3">
-                      <label className="text-xs text-amber-600 dark:text-amber-400 hover:underline font-semibold cursor-pointer">
+                      <label className="text-xs text-sky-600 dark:text-sky-400 hover:underline font-semibold cursor-pointer">
                         Trocar imagem
                         <input
                           type="file"
@@ -383,7 +383,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                   </div>
                 ) : (
                   <>
-                    <div className="w-12 h-12 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-3">
+                    <div className="w-12 h-12 rounded-full bg-sky-100 dark:bg-sky-950/70 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-3">
                       <ImageIcon className="w-6 h-6" />
                     </div>
                     <p className="text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-200">
@@ -416,7 +416,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                     setImagePreview(e.target.value);
                   }}
                   placeholder="https://images.unsplash.com/photo-..."
-                  className="w-full px-3 py-2 text-xs bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                  className="w-full px-3 py-2 text-xs bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                 />
               </div>
             </div>
@@ -433,7 +433,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                   value={name}
                   onChange={(e) => setName(e.target.value)}
                   placeholder="Ex: Silhueta Golden Hour Gestante"
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -444,7 +444,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                 <select
                   value={categoryId}
                   onChange={(e) => setCategoryId(e.target.value)}
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 >
                   {categories.map((c) => (
                         <option key={c.id} value={c.id}>
@@ -468,13 +468,13 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                   value={prompt}
                   onChange={(e) => setPrompt(e.target.value)}
                   placeholder="Cole aqui o prompt completo (ex: Editorial portrait, pregnant woman in silk dress, 85mm f/1.4, cinematic golden light, 8k resolution --ar 3:4)..."
-                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm font-mono bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 text-xs sm:text-sm font-mono bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
 
                 {/* Gemini AI Prompt Helper */}
-                <div className="p-3 bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 rounded-xl space-y-2">
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-800 dark:text-amber-300">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                <div className="p-3 bg-sky-50/60 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-900/50 rounded-xl space-y-2">
+                  <div className="flex items-center gap-1.5 text-xs font-semibold text-sky-800 dark:text-sky-300">
+                    <Sparkles className="w-3.5 h-3.5 text-sky-500" />
                     <span>Assistente de Prompt Gemini AI (Opcional)</span>
                   </div>
                   <div className="flex gap-2">
@@ -483,13 +483,13 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                       value={conceptIdea}
                       onChange={(e) => setConceptIdea(e.target.value)}
                       placeholder="Ex: Gestante de vestido branco no pôr do sol na praia..."
-                      className="flex-1 px-3 py-1.5 text-xs bg-white dark:bg-zinc-800 border border-amber-200 dark:border-amber-800 rounded-lg text-zinc-900 dark:text-zinc-100 focus:outline-hidden"
+                      className="flex-1 px-3 py-1.5 text-xs bg-white dark:bg-zinc-800 border border-sky-200 dark:border-sky-800 rounded-lg text-zinc-900 dark:text-zinc-100 focus:outline-hidden"
                     />
                     <button
                       type="button"
                       disabled={isGeneratingPrompt}
                       onClick={handleGeneratePromptWithAI}
-                      className="px-3 py-1.5 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 disabled:opacity-50 rounded-lg transition-all shadow-2xs shrink-0 flex items-center gap-1.5 cursor-pointer"
+                      className="px-3 py-1.5 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 disabled:opacity-50 rounded-lg transition-all shadow-2xs shrink-0 flex items-center gap-1.5 cursor-pointer"
                     >
                       {isGeneratingPrompt ? (
                         <>
@@ -513,7 +513,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
             <button
               type="submit"
               disabled={isCompressing || isUploading}
-              className="px-6 py-2.5 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 disabled:opacity-50 rounded-xl shadow-xs transition-all flex items-center gap-2 cursor-pointer"
+              className="px-6 py-2.5 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 disabled:opacity-50 rounded-xl shadow-xs transition-all flex items-center gap-2 cursor-pointer"
             >
               {isUploading ? (
                 <>
@@ -592,7 +592,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                         loading="lazy"
                       />
                       <div className="absolute top-2 left-2">
-                        <span className="text-[9px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded-md bg-black/75 text-amber-300 backdrop-blur-xs border border-white/10">
+                        <span className="text-[9px] sm:text-[10px] font-bold px-1.5 sm:px-2 py-0.5 rounded-md bg-black/75 text-sky-300 backdrop-blur-xs border border-white/10">
                           {category?.name || 'Sem Categoria'}
                         </span>
                       </div>
@@ -603,7 +603,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                             e.stopPropagation();
                             openEditModal(photo);
                           }}
-                          className="p-1.5 bg-black/70 hover:bg-amber-600 text-white rounded-lg backdrop-blur-xs transition-colors cursor-pointer"
+                          className="p-1.5 bg-black/70 hover:bg-sky-600 text-white rounded-lg backdrop-blur-xs transition-colors cursor-pointer"
                           title="Editar dados da foto"
                         >
                           <Pencil className="w-3.5 h-3.5" />
@@ -635,7 +635,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                         <button
                           type="button"
                           onClick={() => openEditModal(photo)}
-                          className="text-[11px] sm:text-xs text-amber-600 dark:text-amber-400 hover:underline font-semibold shrink-0 cursor-pointer hidden sm:flex items-center gap-1"
+                          className="text-[11px] sm:text-xs text-sky-600 dark:text-sky-400 hover:underline font-semibold shrink-0 cursor-pointer hidden sm:flex items-center gap-1"
                         >
                           <Pencil className="w-3 h-3" />
                           Editar
@@ -659,15 +659,15 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                       onClick={() => handleCopyPrompt(photo.prompt, photo.name)}
                       className="w-full flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 px-2 text-[11px] sm:text-xs font-semibold text-zinc-700 dark:text-zinc-200 bg-zinc-100 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 rounded-xl transition-all cursor-pointer"
                     >
-                      <Copy className="w-3 h-3 text-amber-600 dark:text-amber-400" />
+                      <Copy className="w-3 h-3 text-sky-600 dark:text-sky-400" />
                       <span>Copiar Prompt</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => openEditModal(photo)}
-                      className="w-full flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 px-2 text-[11px] sm:text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-amber-200 dark:border-amber-800 rounded-xl transition-all cursor-pointer"
+                      className="w-full flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 px-2 text-[11px] sm:text-xs font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/60 dark:hover:bg-sky-900/60 border border-sky-200 dark:border-sky-800 rounded-xl transition-all cursor-pointer"
                     >
-                      <Pencil className="w-3 h-3 text-amber-600 dark:text-amber-400" />
+                      <Pencil className="w-3 h-3 text-sky-600 dark:text-sky-400" />
                       <span>Editar</span>
                     </button>
                   </div>
@@ -690,7 +690,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
           >
             <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
               <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <Pencil className="w-4 h-4 text-amber-600" />
+                <Pencil className="w-4 h-4 text-sky-600" />
                 Editar Foto Modelo: {editingPhoto.name}
               </h2>
               <button
@@ -714,7 +714,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                     value={editName}
                     onChange={(e) => setEditName(e.target.value)}
                     placeholder="Ex: Silhueta Gestante Golden Hour"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                   />
                 </div>
 
@@ -725,7 +725,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                   <select
                     value={editCategoryId}
                     onChange={(e) => setEditCategoryId(e.target.value)}
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                   >
                     {categories.map((c) => (
                       <option key={c.id} value={c.id}>
@@ -749,7 +749,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
 
                 <div className="flex items-center gap-3">
                   <label className="flex items-center gap-2 px-3 py-2 text-xs font-semibold bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 rounded-xl cursor-pointer transition-colors">
-                    {isCompressingEdit ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-amber-600" />}
+                    {isCompressingEdit ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-sky-600" />}
                     <span>Trocar imagem por arquivo</span>
                     <input
                       type="file"
@@ -772,13 +772,13 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                   value={editPrompt}
                   onChange={(e) => setEditPrompt(e.target.value)}
                   placeholder="Prompt de geração..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm font-mono text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm font-mono text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                 />
 
                 {/* Gemini Helper in Edit */}
-                <div className="p-3 bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 rounded-xl space-y-2">
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-800 dark:text-amber-300">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                <div className="p-3 bg-sky-50/60 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-900/50 rounded-xl space-y-2">
+                  <div className="flex items-center gap-1.5 text-xs font-semibold text-sky-800 dark:text-sky-300">
+                    <Sparkles className="w-3.5 h-3.5 text-sky-500" />
                     <span>Refinar prompt com Gemini AI</span>
                   </div>
                   <div className="flex gap-2">
@@ -787,13 +787,13 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                       value={editConceptIdea}
                       onChange={(e) => setEditConceptIdea(e.target.value)}
                       placeholder="Ex: Adicionar iluminação suave de estúdio e fundo escuro..."
-                      className="flex-1 px-3 py-1.5 text-xs bg-white dark:bg-zinc-800 border border-amber-200 dark:border-amber-800 rounded-lg text-zinc-900 dark:text-zinc-100 focus:outline-hidden"
+                      className="flex-1 px-3 py-1.5 text-xs bg-white dark:bg-zinc-800 border border-sky-200 dark:border-sky-800 rounded-lg text-zinc-900 dark:text-zinc-100 focus:outline-hidden"
                     />
                     <button
                       type="button"
                       disabled={isGeneratingEditPrompt}
                       onClick={handleGenerateEditPrompt}
-                      className="px-3 py-1.5 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 disabled:opacity-50 rounded-lg transition-all shadow-2xs shrink-0 flex items-center gap-1 cursor-pointer"
+                      className="px-3 py-1.5 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 disabled:opacity-50 rounded-lg transition-all shadow-2xs shrink-0 flex items-center gap-1 cursor-pointer"
                     >
                       {isGeneratingEditPrompt ? (
                         <>
@@ -821,7 +821,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                  className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                 >
                   <Check className="w-4 h-4" />
                   <span>Salvar Alterações</span>
@@ -847,7 +847,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
                 <h3 className="text-sm sm:text-base font-bold text-white">
                   {lightboxPhoto.name}
                 </h3>
-                <span className="text-xs text-amber-400">
+                <span className="text-xs text-sky-400">
                   {categories.find((c) => c.id === lightboxPhoto.categoryId)?.name || 'Foto Modelo'}
                 </span>
               </div>
@@ -875,7 +875,7 @@ export const UploadModelPhotosView: React.FC<UploadModelPhotosViewProps> = ({
               <button
                 type="button"
                 onClick={() => handleCopyPrompt(lightboxPhoto.prompt, lightboxPhoto.name)}
-                className="flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold text-zinc-950 bg-amber-500 hover:bg-amber-400 rounded-xl transition-colors shrink-0 cursor-pointer"
+                className="flex items-center justify-center gap-2 px-4 py-2 text-xs font-semibold text-zinc-950 bg-sky-500 hover:bg-sky-400 rounded-xl transition-colors shrink-0 cursor-pointer"
               >
                 <Copy className="w-3.5 h-3.5" />
                 <span>Copiar Prompt</span>

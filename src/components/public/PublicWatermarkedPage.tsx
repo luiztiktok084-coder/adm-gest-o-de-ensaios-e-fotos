@@ -71,7 +71,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
     return (
       <div className="min-h-screen bg-zinc-950 flex items-center justify-center text-white">
         <div className="text-center space-y-3">
-          <div className="w-10 h-10 border-3 border-amber-500 border-t-transparent rounded-full animate-spin mx-auto" />
+          <div className="w-10 h-10 border-3 border-sky-500 border-t-transparent rounded-full animate-spin mx-auto" />
           <p className="text-sm font-medium text-zinc-400">Carregando sua prévia com marca d'água...</p>
         </div>
       </div>
@@ -175,11 +175,11 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
   const whatsappUrl = `https://wa.me/5571992955846?text=${whatsappMessage}`;
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100 font-sans selection:bg-amber-500 selection:text-black pb-24">
+    <div className="min-h-screen bg-zinc-950 text-zinc-100 font-sans selection:bg-sky-500 selection:text-black pb-24">
       {/* Public Header */}
       <header className="sticky top-0 z-30 bg-zinc-900/90 backdrop-blur-md border-b border-zinc-800/80 px-4 sm:px-8 py-3.5 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-xl bg-amber-600 flex items-center justify-center text-white shadow-xs">
+          <div className="w-9 h-9 rounded-xl bg-sky-600 flex items-center justify-center text-white shadow-xs">
             <ShieldAlert className="w-5 h-5" />
           </div>
           <div>
@@ -187,7 +187,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
               StudioPhoto • Aprovação de Fotos
             </h2>
             <p className="text-[11px] text-zinc-400">
-              Ensaio: <span className="text-amber-400 font-medium">{client.contractedSession}</span>
+              Ensaio: <span className="text-sky-400 font-medium">{client.contractedSession}</span>
             </p>
           </div>
         </div>
@@ -202,7 +202,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-8 space-y-10">
         {/* Hero Welcome Banner */}
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-zinc-900 via-zinc-900/90 to-zinc-950 border border-zinc-800/80 p-6 sm:p-10 text-center space-y-3">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/10 text-sky-400 border border-sky-500/20">
             <Sparkles className="w-3.5 h-3.5" />
             Galeria de Aprovação & Prévia com Marca D'água
           </span>
@@ -213,11 +213,11 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
 
           <p className="text-xs sm:text-base text-zinc-400 max-w-2xl mx-auto leading-relaxed">
             Suas fotos geradas por Inteligência Artificial estão prontas para sua avaliação!
-            Clique em <strong className="text-emerald-400 font-semibold">"Aprovar Foto"</strong> nas que você mais gostar. Se desejar algum ajuste em qualquer detalhe, utilize a <strong className="text-amber-300 font-semibold">área de texto abaixo de cada foto</strong> para descrever o que deseja corrigir.
+            Clique em <strong className="text-emerald-400 font-semibold">"Aprovar Foto"</strong> nas que você mais gostar. Se desejar algum ajuste em qualquer detalhe, utilize a <strong className="text-sky-300 font-semibold">área de texto abaixo de cada foto</strong> para descrever o que deseja corrigir.
           </p>
 
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl bg-zinc-800/80 border border-zinc-700 text-zinc-300 text-xs font-medium mt-1">
-            <Info className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+            <Info className="w-3.5 h-3.5 text-sky-400 shrink-0" />
             <span>As fotos exibidas contêm a marca d'água de proteção <strong>"{watermarkText}"</strong>. As fotos finais serão entregues limpas e em alta resolução.</span>
           </div>
 
@@ -243,7 +243,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
           <div className="space-y-4">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
               <div className="flex items-center gap-2">
-                <div className="w-7 h-7 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center">
+                <div className="w-7 h-7 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center">
                   <Tag className="w-4 h-4" />
                 </div>
                 <h2 className="text-base sm:text-lg font-bold text-white tracking-tight">
@@ -263,9 +263,9 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                     key={pkg.id}
                     className={`relative flex flex-col justify-between p-5 rounded-2xl border transition-all duration-200 ${
                       pkg.isPopular
-                        ? 'bg-gradient-to-b from-amber-500/10 via-zinc-900 to-zinc-900 border-amber-500/60 shadow-lg ring-1 ring-amber-500/30'
+                        ? 'bg-gradient-to-b from-sky-500/10 via-zinc-900 to-zinc-900 border-sky-500/60 shadow-lg ring-1 ring-sky-500/30'
                         : isMatch
-                        ? 'bg-zinc-900 border-amber-400 shadow-md'
+                        ? 'bg-zinc-900 border-sky-400 shadow-md'
                         : 'bg-zinc-900/70 border-zinc-800 hover:border-zinc-700'
                     }`}
                   >
@@ -274,7 +274,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                         {pkg.name}
                       </span>
                       {pkg.badge && (
-                        <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-500 text-zinc-950 uppercase tracking-wider shadow-xs">
+                        <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-sky-500 text-zinc-950 uppercase tracking-wider shadow-xs">
                           {pkg.badge}
                         </span>
                       )}
@@ -282,12 +282,12 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
 
                     <div className="space-y-1 mb-3">
                       <div className="flex items-baseline gap-1.5">
-                        <span className="text-2xl font-black text-amber-400 tracking-tight">
+                        <span className="text-2xl font-black text-sky-400 tracking-tight">
                           {pkg.price}
                         </span>
                       </div>
                       <div className="flex items-center gap-1.5 text-xs text-zinc-300 font-semibold">
-                        <Layers className="w-3.5 h-3.5 text-amber-500" />
+                        <Layers className="w-3.5 h-3.5 text-sky-500" />
                         <span>{pkg.photoCount} Fotos em Alta Resolução</span>
                       </div>
                     </div>
@@ -297,7 +297,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                     </p>
 
                     {approvedCount > 0 && isMatch && (
-                      <div className="mt-4 pt-3 border-t border-amber-500/30 flex items-center gap-1.5 text-[11px] font-bold text-amber-400">
+                      <div className="mt-4 pt-3 border-t border-sky-500/30 flex items-center gap-1.5 text-[11px] font-bold text-sky-400">
                         <Check className="w-3.5 h-3.5 stroke-[3]" />
                         <span>Seu número de fotos aprovadas ({approvedCount} fotos)</span>
                       </div>
@@ -315,7 +315,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
         <div className="space-y-4 pt-2">
           <div className="flex items-center justify-between">
             <h3 className="text-sm font-bold text-zinc-300 uppercase tracking-wider flex items-center gap-2">
-              <ShieldAlert className="w-4 h-4 text-amber-500" />
+              <ShieldAlert className="w-4 h-4 text-sky-500" />
               <span>Fotos disponíveis para sua aprovação ({photos.length})</span>
             </h3>
             <span className="text-xs text-zinc-500">
@@ -339,7 +339,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                     key={photo.id || index}
                     className={`group relative rounded-2xl overflow-hidden border-2 transition-all duration-200 shadow-md select-none touch-manipulation flex flex-col justify-between ${
                       isApproved
-                        ? 'border-amber-500 ring-2 sm:ring-4 ring-amber-500/25 shadow-amber-500/10 shadow-xl scale-[1.01]'
+                        ? 'border-sky-500 ring-2 sm:ring-4 ring-sky-500/25 shadow-sky-500/10 shadow-xl scale-[1.01]'
                         : 'border-zinc-800/90 hover:border-zinc-600 bg-zinc-900 hover:shadow-xl'
                     }`}
                   >
@@ -377,7 +377,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                           }}
                           className={`absolute top-2 sm:top-3 right-2 sm:right-3 w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center transition-all cursor-pointer z-10 ${
                             isApproved
-                              ? 'bg-amber-500 text-zinc-950 shadow-lg scale-100 ring-2 ring-white/20'
+                              ? 'bg-sky-500 text-zinc-950 shadow-lg scale-100 ring-2 ring-white/20'
                               : 'bg-black/60 text-white/70 border border-white/20 scale-90 group-hover:scale-100 hover:bg-black/90'
                           }`}
                           title={isApproved ? 'Desmarcar aprovação' : 'Aprovar foto'}
@@ -397,7 +397,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                             e.stopPropagation();
                             setPreviewPhoto(photo);
                           }}
-                          className="absolute bottom-10 sm:bottom-12 right-2 sm:right-3 p-1.5 sm:p-2 rounded-xl bg-black/70 hover:bg-amber-500 text-white hover:text-zinc-950 backdrop-blur-xs opacity-90 sm:opacity-0 group-hover:opacity-100 transition-all cursor-pointer shadow-md z-10"
+                          className="absolute bottom-10 sm:bottom-12 right-2 sm:right-3 p-1.5 sm:p-2 rounded-xl bg-black/70 hover:bg-sky-500 text-white hover:text-zinc-950 backdrop-blur-xs opacity-90 sm:opacity-0 group-hover:opacity-100 transition-all cursor-pointer shadow-md z-10"
                           title="Ampliar foto em alta resolução"
                         >
                           <Eye className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
@@ -415,11 +415,11 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                       <div className="p-2.5 sm:p-3 bg-zinc-900/90 border-t border-zinc-800 space-y-1.5">
                         <label className="block text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-zinc-400 flex items-center justify-between">
                           <span className="flex items-center gap-1">
-                            <Edit3 className="w-3 h-3 text-amber-500" />
+                            <Edit3 className="w-3 h-3 text-sky-500" />
                             <span>Ajustes (opcional):</span>
                           </span>
                           {isApproved && (
-                            <span className="text-[10px] font-bold text-amber-400">
+                            <span className="text-[10px] font-bold text-sky-400">
                               Aprovada ✓
                             </span>
                           )}
@@ -429,7 +429,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                           onChange={(e) => handleFeedbackChange(photo.id, e.target.value)}
                           placeholder="Descreva ajustes nesta foto caso deseje..."
                           rows={2}
-                          className="w-full p-2 text-xs bg-zinc-950/80 border border-zinc-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500/30 rounded-xl text-zinc-200 placeholder-zinc-600 resize-none transition-all leading-snug"
+                          className="w-full p-2 text-xs bg-zinc-950/80 border border-zinc-800 focus:border-sky-500 focus:ring-1 focus:ring-sky-500/30 rounded-xl text-zinc-200 placeholder-zinc-600 resize-none transition-all leading-snug"
                         />
                       </div>
                     </div>
@@ -456,7 +456,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                   <h3 className="text-xs sm:text-base font-bold text-white truncate">
                     {previewPhoto.name}
                   </h3>
-                  <span className="text-[10px] sm:text-xs text-amber-400 font-medium truncate block">
+                  <span className="text-[10px] sm:text-xs text-sky-400 font-medium truncate block">
                     Visualização da Prévia • Marca D'água de Proteção
                   </span>
                 </div>
@@ -524,7 +524,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
           <div className="fixed bottom-4 inset-x-3 sm:sticky sm:bottom-6 z-40 max-w-lg mx-auto p-3.5 sm:p-4 bg-zinc-900/95 backdrop-blur-md border border-zinc-700/80 rounded-2xl shadow-2xl space-y-2.5 sm:space-y-3 text-center">
             <div className="flex items-center justify-between text-xs px-1">
               <span className="text-zinc-400">Resumo da Avaliação:</span>
-              <span className="font-bold text-amber-400 text-xs sm:text-sm">
+              <span className="font-bold text-sky-400 text-xs sm:text-sm">
                 {approvedCount} fotos aprovadas • {feedbackCount} correções
               </span>
             </div>
@@ -532,7 +532,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
             <button
               onClick={handleConfirmProof}
               disabled={isSubmitting}
-              className="w-full flex items-center justify-center gap-2 py-3 px-6 text-xs sm:text-sm font-bold text-zinc-950 bg-amber-500 hover:bg-amber-400 active:bg-amber-600 disabled:opacity-40 disabled:cursor-not-allowed rounded-xl transition-all shadow-lg shadow-amber-500/20 cursor-pointer"
+              className="w-full flex items-center justify-center gap-2 py-3 px-6 text-xs sm:text-sm font-bold text-zinc-950 bg-sky-500 hover:bg-sky-400 active:bg-sky-600 disabled:opacity-40 disabled:cursor-not-allowed rounded-xl transition-all shadow-lg shadow-sky-500/20 cursor-pointer"
             >
               {isSubmitting ? (
                 <>
@@ -581,10 +581,10 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
                   className="p-5 rounded-2xl bg-zinc-900/60 border border-zinc-800/90 hover:border-zinc-700 hover:bg-zinc-900 transition-all flex flex-col justify-between space-y-3 group"
                 >
                   <div className="space-y-2.5">
-                    <div className="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center group-hover:scale-105 group-hover:bg-amber-500 group-hover:text-zinc-950 transition-all">
+                    <div className="w-9 h-9 rounded-xl bg-sky-500/10 text-sky-400 border border-sky-500/20 flex items-center justify-center group-hover:scale-105 group-hover:bg-sky-500 group-hover:text-zinc-950 transition-all">
                       <IconComponent className="w-4 h-4" />
                     </div>
-                    <h3 className="text-xs sm:text-sm font-bold text-zinc-100 group-hover:text-amber-400 transition-colors">
+                    <h3 className="text-xs sm:text-sm font-bold text-zinc-100 group-hover:text-sky-400 transition-colors">
                       {service.title}
                     </h3>
                   </div>
@@ -597,7 +597,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
           </div>
 
           {/* Banner Especial de Pacotes Mensais com Todos os Serviços Juntos */}
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-amber-600 via-amber-700 to-amber-900 p-6 sm:p-8 text-white shadow-2xl flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-sky-600 via-sky-700 to-sky-900 p-6 sm:p-8 text-white shadow-2xl flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-2 max-w-xl">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-white/20 backdrop-blur-xs text-white border border-white/20">
                 <Sparkles className="w-3.5 h-3.5" />
@@ -606,7 +606,7 @@ export const PublicWatermarkedPage: React.FC<PublicWatermarkedPageProps> = ({ to
               <h3 className="text-xl sm:text-2xl font-black tracking-tight">
                 Temos Pacotes com todos os Serviços Juntos mensal.
               </h3>
-              <p className="text-xs sm:text-sm text-amber-100 leading-relaxed">
+              <p className="text-xs sm:text-sm text-sky-100 leading-relaxed">
                 Tenha um time completo cuidando do seu site, redes sociais, anúncios, Google e vídeos com acompanhamento contínuo e planos sob medida para seu negócio.
               </p>
             </div>

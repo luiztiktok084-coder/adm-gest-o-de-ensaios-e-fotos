@@ -61,9 +61,9 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
   return (
     <div className="min-h-screen w-full bg-zinc-950 text-zinc-100 flex items-center justify-center p-3 sm:p-6 lg:p-10 relative overflow-hidden font-sans select-none">
       {/* Background Decorative Blur & Lighting */}
-      <div className="absolute -top-40 -left-40 w-96 h-96 bg-amber-600/20 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] bg-amber-700/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -top-40 -left-40 w-96 h-96 bg-sky-600/20 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-40 -right-40 w-96 h-96 bg-sky-500/15 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] bg-sky-700/5 rounded-full blur-3xl pointer-events-none" />
 
       {/* Background Studio Grid Lines */}
       <div 
@@ -78,20 +78,20 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
       <div className="w-full max-w-5xl bg-zinc-900/90 border border-zinc-800/90 rounded-2xl sm:rounded-3xl shadow-2xl backdrop-blur-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 relative z-10">
         
         {/* Left Side: Brand Showcase & Studio Visuals (Desktop) */}
-        <div className="lg:col-span-5 bg-gradient-to-br from-zinc-900 via-zinc-900 to-amber-950/40 p-6 sm:p-10 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-zinc-800/80 relative overflow-hidden">
+        <div className="lg:col-span-5 bg-gradient-to-br from-zinc-900 via-zinc-900 to-sky-950/40 p-6 sm:p-10 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-zinc-800/80 relative overflow-hidden">
           {/* Subtle Accent Glow */}
-          <div className="absolute top-0 right-0 w-48 h-48 bg-amber-500/10 rounded-full blur-2xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-48 h-48 bg-sky-500/10 rounded-full blur-2xl pointer-events-none" />
 
           {/* Studio Brand Header */}
           <div className="space-y-6 relative z-10">
             <div className="flex items-center gap-3">
-              <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-amber-600 to-amber-500 flex items-center justify-center text-white shadow-lg shadow-amber-600/20 ring-1 ring-amber-400/30">
+              <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-sky-600 to-sky-500 flex items-center justify-center text-white shadow-lg shadow-sky-600/20 ring-1 ring-sky-400/30">
                 <Camera className="w-6 h-6" />
               </div>
               <div>
                 <h1 className="text-lg sm:text-xl font-bold tracking-tight text-white flex items-center gap-1.5">
                   <span>StudioPhoto</span>
-                  <span className="text-[10px] uppercase font-black px-1.5 py-0.5 rounded-md bg-amber-500/20 text-amber-400 border border-amber-500/30">
+                  <span className="text-[10px] uppercase font-black px-1.5 py-0.5 rounded-md bg-sky-500/20 text-sky-400 border border-sky-500/30">
                     IA
                   </span>
                 </h1>
@@ -103,8 +103,8 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
 
             {/* Headline */}
             <div className="space-y-2 pt-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-zinc-800/90 text-amber-300 border border-amber-500/20 shadow-xs">
-                <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-zinc-800/90 text-sky-300 border border-sky-500/20 shadow-xs">
+                <Sparkles className="w-3.5 h-3.5 text-sky-400" />
                 Painel Profissional do Fotógrafo
               </span>
               <h2 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight leading-snug">
@@ -118,7 +118,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
             {/* Feature Highlights Pills */}
             <div className="space-y-2.5 pt-2">
               <div className="flex items-center gap-3 p-2.5 rounded-xl bg-zinc-950/50 border border-zinc-800/60">
-                <div className="w-7 h-7 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center shrink-0">
+                <div className="w-7 h-7 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center shrink-0">
                   <ImageIcon className="w-4 h-4" />
                 </div>
                 <div className="min-w-0">
@@ -151,7 +151,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
 
           {/* Bottom Security Badge */}
           <div className="pt-6 mt-6 border-t border-zinc-800/60 flex items-center gap-2 text-xs text-zinc-400">
-            <ShieldCheck className="w-4 h-4 text-amber-500 shrink-0" />
+            <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0" />
             <span>Ambiente restrito e autenticação protegida</span>
           </div>
         </div>
@@ -196,7 +196,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="seu.email@exemplo.com"
                     autoComplete="email"
-                    className="w-full pl-10 pr-4 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/50 focus:border-amber-500 transition-all"
+                    className="w-full pl-10 pr-4 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/50 focus:border-sky-500 transition-all"
                   />
                 </div>
               </div>
@@ -219,7 +219,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="••••••••••••"
                     autoComplete="current-password"
-                    className="w-full pl-10 pr-11 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500/50 focus:border-amber-500 transition-all"
+                    className="w-full pl-10 pr-11 py-3 rounded-xl bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500/50 focus:border-sky-500 transition-all"
                   />
                   <button
                     type="button"
@@ -243,7 +243,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
                     type="checkbox"
                     checked={rememberMe}
                     onChange={(e) => setRememberMe(e.target.checked)}
-                    className="w-4 h-4 rounded bg-zinc-950 border-zinc-700 text-amber-600 focus:ring-amber-500 focus:ring-offset-zinc-900 cursor-pointer"
+                    className="w-4 h-4 rounded bg-zinc-950 border-zinc-700 text-sky-600 focus:ring-sky-500 focus:ring-offset-zinc-900 cursor-pointer"
                   />
                   <span className="text-xs text-zinc-300 font-medium">
                     Lembrar meu acesso
@@ -255,7 +255,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-amber-600 to-amber-500 hover:from-amber-500 hover:to-amber-400 active:from-amber-700 active:to-amber-600 text-white font-bold text-sm tracking-wide shadow-lg shadow-amber-600/25 hover:shadow-amber-600/35 transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer mt-2"
+                className="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-sky-600 to-sky-500 hover:from-sky-500 hover:to-sky-400 active:from-sky-700 active:to-sky-600 text-white font-bold text-sm tracking-wide shadow-lg shadow-sky-600/25 hover:shadow-sky-600/35 transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer mt-2"
               >
                 {isLoading ? (
                   <>
@@ -277,7 +277,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onLoginSuccess }) => {
                 href="#/modelos"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs text-zinc-400 hover:text-amber-300 transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs text-zinc-400 hover:text-sky-300 transition-colors"
               >
                 <span>ACESSAR GALERIA DE FOTOS</span>
                 <ArrowRight className="w-3 h-3" />

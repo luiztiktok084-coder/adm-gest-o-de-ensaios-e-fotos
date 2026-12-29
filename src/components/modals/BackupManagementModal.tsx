@@ -207,7 +207,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
         {/* Header */}
         <div className="p-4 sm:p-5 border-b border-zinc-200 dark:border-zinc-800 flex items-start justify-between bg-zinc-50/50 dark:bg-zinc-900/50">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-amber-500/10 dark:bg-amber-500/20 border border-amber-500/30 flex items-center justify-center text-amber-600 dark:text-amber-400 shrink-0">
+            <div className="w-10 h-10 rounded-xl bg-sky-500/10 dark:bg-sky-500/20 border border-sky-500/30 flex items-center justify-center text-sky-600 dark:text-sky-400 shrink-0">
               <ShieldCheck className="w-5 h-5" />
             </div>
             <div>
@@ -238,7 +238,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
             onClick={() => setActiveTab('export')}
             className={`pb-2.5 px-3 text-xs font-semibold flex items-center gap-1.5 border-b-2 transition-all cursor-pointer ${
               activeTab === 'export'
-                ? 'border-amber-500 text-amber-600 dark:text-amber-400'
+                ? 'border-sky-500 text-sky-600 dark:text-sky-400'
                 : 'border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-300'
             }`}
           >
@@ -251,7 +251,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
             onClick={() => setActiveTab('preview')}
             className={`pb-2.5 px-3 text-xs font-semibold flex items-center gap-1.5 border-b-2 transition-all cursor-pointer ${
               activeTab === 'preview'
-                ? 'border-amber-500 text-amber-600 dark:text-amber-400'
+                ? 'border-sky-500 text-sky-600 dark:text-sky-400'
                 : 'border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-300'
             }`}
           >
@@ -264,7 +264,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
             onClick={() => setActiveTab('restore')}
             className={`pb-2.5 px-3 text-xs font-semibold flex items-center gap-1.5 border-b-2 transition-all cursor-pointer ${
               activeTab === 'restore'
-                ? 'border-amber-500 text-amber-600 dark:text-amber-400'
+                ? 'border-sky-500 text-sky-600 dark:text-sky-400'
                 : 'border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-300'
             }`}
           >
@@ -282,7 +282,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
                 <div className="p-3 rounded-xl bg-zinc-50 dark:bg-zinc-800/60 border border-zinc-200 dark:border-zinc-700/80">
                   <div className="flex items-center gap-1.5 text-zinc-500 dark:text-zinc-400 text-xs">
-                    <Users className="w-3.5 h-3.5 text-amber-500" />
+                    <Users className="w-3.5 h-3.5 text-sky-500" />
                     <span>Clientes</span>
                   </div>
                   <p className="text-lg font-bold text-zinc-900 dark:text-zinc-100 mt-1">
@@ -342,10 +342,10 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
               </div>
 
               {/* Primary Action Button */}
-              <div className="p-4 rounded-xl bg-gradient-to-br from-amber-500/10 via-amber-500/5 to-transparent border border-amber-300 dark:border-amber-900/50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="p-4 rounded-xl bg-gradient-to-br from-sky-500/10 via-sky-500/5 to-transparent border border-sky-300 dark:border-sky-900/50 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="space-y-1">
                   <h3 className="text-sm font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                    <HardDrive className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                    <HardDrive className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                     <span>Download Local do Arquivo JSON de Backup</span>
                   </h3>
                   <p className="text-xs text-zinc-600 dark:text-zinc-400 max-w-md">
@@ -357,7 +357,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
                   type="button"
                   onClick={handleDownload}
                   disabled={isDownloading}
-                  className="flex items-center justify-center gap-2 px-4 py-2.5 bg-amber-600 hover:bg-amber-700 active:bg-amber-800 text-white text-xs font-semibold rounded-xl shadow-sm transition-all cursor-pointer shrink-0 disabled:opacity-50"
+                  className="flex items-center justify-center gap-2 px-4 py-2.5 bg-sky-600 hover:bg-sky-700 active:bg-sky-800 text-white text-xs font-semibold rounded-xl shadow-sm transition-all cursor-pointer shrink-0 disabled:opacity-50"
                 >
                   <Download className="w-4 h-4" />
                   <span>Baixar Backup Completo JSON</span>
@@ -389,7 +389,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
                       onChange={(e) => handleToggleAutoBackup(e.target.checked)}
                       className="sr-only peer"
                     />
-                    <div className="w-9 h-5 bg-zinc-300 dark:bg-zinc-700 peer-focus:outline-hidden rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-amber-600"></div>
+                    <div className="w-9 h-5 bg-zinc-300 dark:bg-zinc-700 peer-focus:outline-hidden rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-sky-600"></div>
                   </label>
                 </div>
 
@@ -411,7 +411,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
                       onChange={(e) => handleToggleAutoDownload(e.target.checked)}
                       className="sr-only peer"
                     />
-                    <div className="w-9 h-5 bg-zinc-300 dark:bg-zinc-700 peer-focus:outline-hidden rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-amber-600"></div>
+                    <div className="w-9 h-5 bg-zinc-300 dark:bg-zinc-700 peer-focus:outline-hidden rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-zinc-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-sky-600"></div>
                   </label>
                 </div>
               </div>
@@ -454,8 +454,8 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
           {/* TAB 3: RESTORE BACKUP */}
           {activeTab === 'restore' && (
             <div className="space-y-4">
-              <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/50 text-amber-800 dark:text-amber-300 text-xs flex items-start gap-2.5">
-                <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+              <div className="p-3.5 rounded-xl bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-900/50 text-sky-800 dark:text-sky-300 text-xs flex items-start gap-2.5">
+                <AlertTriangle className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
                 <div>
                   <span className="font-semibold">Aviso de Restauração:</span> A restauração vai substituir os clientes, categorias, catálogo de fotos modelo e pacotes de valores atuais pelos dados presentes no arquivo de backup selecionado.
                 </div>
@@ -464,7 +464,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
               {/* Upload Dropzone */}
               <div
                 onClick={() => fileInputRef.current?.click()}
-                className="border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-amber-500 dark:hover:border-amber-500 rounded-xl p-6 text-center cursor-pointer transition-colors bg-zinc-50/50 dark:bg-zinc-800/30"
+                className="border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-sky-500 dark:hover:border-sky-500 rounded-xl p-6 text-center cursor-pointer transition-colors bg-zinc-50/50 dark:bg-zinc-800/30"
               >
                 <input
                   type="file"
@@ -473,7 +473,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
                   accept=".json,application/json"
                   className="hidden"
                 />
-                <FileJson className="w-10 h-10 text-amber-500 mx-auto mb-2" />
+                <FileJson className="w-10 h-10 text-sky-500 mx-auto mb-2" />
                 <p className="text-xs font-semibold text-zinc-800 dark:text-zinc-200">
                   {restoreFileName ? restoreFileName : 'Clique para selecionar o arquivo de backup .JSON'}
                 </p>
@@ -597,7 +597,7 @@ export const BackupManagementModal: React.FC<BackupManagementModalProps> = ({
               <button
                 type="button"
                 onClick={handleDownload}
-                className="flex items-center gap-1.5 px-3.5 py-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold rounded-xl shadow-xs transition-colors cursor-pointer"
+                className="flex items-center gap-1.5 px-3.5 py-1.5 bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold rounded-xl shadow-xs transition-colors cursor-pointer"
               >
                 <Download className="w-3.5 h-3.5" />
                 <span>Baixar JSON</span>

@@ -196,7 +196,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
         <select
           value={selectedClientId}
           onChange={(e) => setSelectedClientId(e.target.value)}
-          className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 font-medium"
+          className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500 font-medium"
         >
           {clients.map((c) => (
             <option key={c.id} value={c.id}>
@@ -210,7 +210,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
           <div
             className={`p-3.5 rounded-xl border text-xs leading-relaxed flex items-start gap-2.5 ${
               currentClient.status === 'Aguardando seleção'
-                ? 'bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-900/60 text-amber-800 dark:text-amber-300'
+                ? 'bg-sky-50 dark:bg-sky-950/40 border-sky-200 dark:border-sky-900/60 text-sky-800 dark:text-sky-300'
                 : currentClient.status === 'Selecionado'
                 ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-900/60 text-emerald-800 dark:text-emerald-300'
                 : currentClient.status === 'Em produção'
@@ -219,7 +219,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
             }`}
           >
             <div className="shrink-0 mt-0.5">
-              {currentClient.status === 'Aguardando seleção' && <Clock className="w-4 h-4 text-amber-600" />}
+              {currentClient.status === 'Aguardando seleção' && <Clock className="w-4 h-4 text-sky-600" />}
               {currentClient.status === 'Selecionado' && <CheckCircle2 className="w-4 h-4 text-emerald-600" />}
               {currentClient.status === 'Em produção' && <Sparkles className="w-4 h-4 text-purple-600" />}
               {currentClient.status === 'Entregue' && <PackageCheck className="w-4 h-4 text-sky-600" />}
@@ -251,27 +251,27 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
             <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl shadow-2xs overflow-hidden">
               <div className="px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 flex items-center justify-between">
                 <h3 className="text-sm font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                  <UploadCloud className="w-4 h-4 text-amber-600" />
+                  <UploadCloud className="w-4 h-4 text-sky-600" />
                   Upload das Fotos Finais Geradas ({currentClient.name})
                 </h3>
-                <span className="text-[11px] font-medium text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/60 px-2 py-0.5 rounded-full">
+                <span className="text-[11px] font-medium text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/60 px-2 py-0.5 rounded-full">
                   Muda status para "Entregue"
                 </span>
               </div>
 
               <form onSubmit={handleUploadFinalImages} className="p-6 space-y-5">
                 {/* File Drop / Multi upload */}
-                <div className="relative border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-amber-500 dark:hover:border-amber-500 rounded-2xl p-6 text-center bg-zinc-50/50 dark:bg-zinc-800/30 transition-all flex flex-col items-center justify-center min-h-[160px]">
+                <div className="relative border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-sky-500 dark:hover:border-sky-500 rounded-2xl p-6 text-center bg-zinc-50/50 dark:bg-zinc-800/30 transition-all flex flex-col items-center justify-center min-h-[160px]">
                   {isProcessingUpload ? (
                     <div className="flex flex-col items-center justify-center gap-2 py-4">
-                      <Loader2 className="w-6 h-6 text-amber-600 animate-spin" />
+                      <Loader2 className="w-6 h-6 text-sky-600 animate-spin" />
                       <p className="text-xs font-medium text-zinc-600 dark:text-zinc-400">
                         Otimizando fotos finais...
                       </p>
                     </div>
                   ) : (
                     <>
-                      <div className="w-10 h-10 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-2">
+                      <div className="w-10 h-10 rounded-full bg-sky-100 dark:bg-sky-950/70 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-2">
                         <ImageIcon className="w-5 h-5" />
                       </div>
                       <p className="text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-200">
@@ -345,7 +345,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
                   <button
                     type="submit"
                     disabled={isProcessingUpload}
-                    className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 disabled:opacity-50 rounded-xl transition-all shadow-xs flex items-center gap-2 cursor-pointer"
+                    className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 disabled:opacity-50 rounded-xl transition-all shadow-xs flex items-center gap-2 cursor-pointer"
                   >
                     <UploadCloud className="w-4 h-4" />
                     <span>Vincular Fotos & Marcar como "Entregue"</span>
@@ -398,7 +398,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
                               if (ok) showToast(`Download de ${photo.name} iniciado!`, 'success');
                               else showToast(`Erro ao baixar ${photo.name}.`, 'error');
                             }}
-                            className="p-1.5 bg-zinc-900/80 hover:bg-amber-500 hover:text-zinc-950 text-white rounded-lg cursor-pointer shadow-md transition-colors"
+                            className="p-1.5 bg-zinc-900/80 hover:bg-sky-500 hover:text-zinc-950 text-white rounded-lg cursor-pointer shadow-md transition-colors"
                             title="Baixar imagem individual"
                           >
                             <Download className="w-4 h-4" />
@@ -427,7 +427,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
           <div className="space-y-6">
             <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-6 shadow-2xs space-y-5">
               <div className="space-y-1">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                   Resumo da Entrega
                 </span>
                 <h3 className="text-lg font-bold text-zinc-900 dark:text-zinc-100">
@@ -461,7 +461,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
                       onClick={() => handleCopyDeliveryLink(currentClient.token, currentClient.name)}
                       className="w-full flex items-center justify-center gap-2 py-2 px-3 text-xs font-semibold text-zinc-800 dark:text-zinc-200 bg-white dark:bg-zinc-700 border border-zinc-200 dark:border-zinc-600 hover:bg-zinc-50 dark:hover:bg-zinc-600 rounded-xl transition-all shadow-2xs"
                     >
-                      <Copy className="w-3.5 h-3.5 text-amber-500" />
+                      <Copy className="w-3.5 h-3.5 text-sky-500" />
                       <span>Copiar Link de Entrega</span>
                     </button>
 
@@ -491,7 +491,7 @@ export const FinalDeliveryView: React.FC<FinalDeliveryViewProps> = ({ clients })
                 <button
                   onClick={() => handleDownloadZipNow(currentClient)}
                   disabled={isZipping || !currentClient.finalPhotos || currentClient.finalPhotos.length === 0}
-                  className="w-full flex items-center justify-center gap-2 py-2.5 px-3 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 disabled:opacity-50 rounded-xl transition-all shadow-xs cursor-pointer"
+                  className="w-full flex items-center justify-center gap-2 py-2.5 px-3 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 disabled:opacity-50 rounded-xl transition-all shadow-xs cursor-pointer"
                 >
                   <Download className="w-4 h-4" />
                   <span>

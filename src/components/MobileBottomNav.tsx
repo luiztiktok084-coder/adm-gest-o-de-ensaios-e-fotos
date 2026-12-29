@@ -40,7 +40,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
       label: 'Clientes',
       icon: Users,
       badge: awaitingCount > 0 ? awaitingCount : undefined,
-      badgeColor: 'bg-amber-500 text-zinc-950',
+      badgeColor: 'bg-sky-500 text-zinc-950',
     },
     {
       id: 'categories' as NavView,
@@ -79,12 +79,12 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
             onClick={() => onSelectView(item.id)}
             className={`relative flex flex-col items-center justify-center py-1 px-2 rounded-xl transition-all min-w-[54px] cursor-pointer ${
               isActive
-                ? 'text-amber-400 font-bold'
+                ? 'text-sky-400 font-bold'
                 : 'text-zinc-400 hover:text-zinc-200'
             }`}
           >
             <div className="relative">
-              <Icon className={`w-5 h-5 ${isActive ? 'scale-110 text-amber-400' : ''} transition-transform`} />
+              <Icon className={`w-5 h-5 ${isActive ? 'scale-110 text-sky-400' : ''} transition-transform`} />
               {item.badge !== undefined && (
                 <span
                   className={`absolute -top-1.5 -right-2.5 text-[10px] font-black w-4 h-4 rounded-full flex items-center justify-center ${item.badgeColor} shadow-xs`}
@@ -97,7 +97,7 @@ export const MobileBottomNav: React.FC<MobileBottomNavProps> = ({
               {item.label}
             </span>
             {isActive && (
-              <span className="w-1 h-1 bg-amber-400 rounded-full mt-0.5" />
+              <span className="w-1 h-1 bg-sky-400 rounded-full mt-0.5" />
             )}
           </button>
         );

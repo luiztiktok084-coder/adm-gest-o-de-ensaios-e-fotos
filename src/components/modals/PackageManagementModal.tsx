@@ -95,7 +95,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between px-4 sm:px-6 py-4 sm:py-5 border-b border-zinc-100 dark:border-zinc-800">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 flex items-center justify-center shrink-0">
+            <div className="w-10 h-10 rounded-2xl bg-sky-500/10 text-sky-600 dark:text-sky-400 border border-sky-500/20 flex items-center justify-center shrink-0">
               <Tag className="w-5 h-5" />
             </div>
             <div>
@@ -125,7 +125,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
               <button
                 type="button"
                 onClick={handleAddPackage}
-                className="flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 rounded-xl transition-colors cursor-pointer shadow-xs"
+                className="flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 rounded-xl transition-colors cursor-pointer shadow-xs"
               >
                 <Plus className="w-3.5 h-3.5" />
                 <span>Adicionar Pacote</span>
@@ -135,7 +135,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
 
           {packages.length === 0 ? (
             <div className="p-8 text-center border-2 border-dashed border-zinc-200 dark:border-zinc-800 rounded-2xl space-y-3">
-              <div className="w-12 h-12 rounded-2xl bg-amber-500/10 text-amber-500 flex items-center justify-center mx-auto">
+              <div className="w-12 h-12 rounded-2xl bg-sky-500/10 text-sky-500 flex items-center justify-center mx-auto">
                 <Tag className="w-6 h-6" />
               </div>
               <p className="text-sm font-bold text-zinc-800 dark:text-zinc-200">
@@ -152,7 +152,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                 key={pkg.id}
                 className={`relative p-5 rounded-2xl border transition-all ${
                   pkg.isPopular
-                    ? 'bg-amber-50/40 dark:bg-amber-950/20 border-amber-400 dark:border-amber-700/60 shadow-md ring-1 ring-amber-400/20'
+                    ? 'bg-sky-50/40 dark:bg-sky-950/20 border-sky-400 dark:border-sky-700/60 shadow-md ring-1 ring-sky-400/20'
                     : 'bg-zinc-50/70 dark:bg-zinc-950/60 border-zinc-200 dark:border-zinc-800'
                 }`}
               >
@@ -167,8 +167,8 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                       onClick={() => handleSetPopular(index)}
                       className={`flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-semibold transition-colors cursor-pointer ${
                         pkg.isPopular
-                          ? 'bg-amber-500 text-zinc-950 font-bold'
-                          : 'bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 hover:text-amber-500'
+                          ? 'bg-sky-500 text-zinc-950 font-bold'
+                          : 'bg-zinc-200 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-400 hover:text-sky-500'
                       }`}
                       title="Marcar como pacote mais vendido / destaque"
                     >
@@ -199,7 +199,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                       value={pkg.name}
                       onChange={(e) => handleUpdatePackage(index, 'name', e.target.value)}
                       placeholder="Ex: Pacote Profissional"
-                      className="w-full px-3 py-2 text-xs font-semibold bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500"
+                      className="w-full px-3 py-2 text-xs font-semibold bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500"
                     />
                   </div>
 
@@ -218,7 +218,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                           onChange={(e) =>
                             handleUpdatePackage(index, 'photoCount', parseInt(e.target.value) || 1)
                           }
-                          className="w-full pl-8 pr-3 py-2 text-xs font-semibold bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500"
+                          className="w-full pl-8 pr-3 py-2 text-xs font-semibold bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500"
                         />
                         <Layers className="w-3.5 h-3.5 text-zinc-400 absolute left-2.5 top-1/2 -translate-y-1/2" />
                       </div>
@@ -234,9 +234,9 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                           value={pkg.price}
                           onChange={(e) => handleUpdatePackage(index, 'price', e.target.value)}
                           placeholder="Ex: R$ 347,00"
-                          className="w-full pl-8 pr-3 py-2 text-xs font-bold text-amber-600 dark:text-amber-400 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500"
+                          className="w-full pl-8 pr-3 py-2 text-xs font-bold text-sky-600 dark:text-sky-400 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500"
                         />
-                        <DollarSign className="w-3.5 h-3.5 text-amber-500 absolute left-2.5 top-1/2 -translate-y-1/2" />
+                        <DollarSign className="w-3.5 h-3.5 text-sky-500 absolute left-2.5 top-1/2 -translate-y-1/2" />
                       </div>
                     </div>
                   </div>
@@ -251,7 +251,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                       value={pkg.badge || ''}
                       onChange={(e) => handleUpdatePackage(index, 'badge', e.target.value)}
                       placeholder="Ex: Mais Escolhido, Popular, Recomendado"
-                      className="w-full px-3 py-2 text-xs bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500"
+                      className="w-full px-3 py-2 text-xs bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500"
                     />
                   </div>
 
@@ -265,7 +265,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
                       value={pkg.description}
                       onChange={(e) => handleUpdatePackage(index, 'description', e.target.value)}
                       placeholder="O que está incluso neste pacote..."
-                      className="w-full px-3 py-2 text-xs bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500 resize-none"
+                      className="w-full px-3 py-2 text-xs bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-xl focus:outline-none focus:ring-2 focus:ring-sky-500 resize-none"
                     />
                   </div>
                 </div>
@@ -291,7 +291,7 @@ export const PackageManagementModal: React.FC<PackageManagementModalProps> = ({
             <button
               type="button"
               onClick={handleSave}
-              className="flex-1 sm:flex-none flex items-center justify-center gap-2 px-5 py-2 text-xs font-bold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-all shadow-md cursor-pointer"
+              className="flex-1 sm:flex-none flex items-center justify-center gap-2 px-5 py-2 text-xs font-bold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-all shadow-md cursor-pointer"
             >
               <Check className="w-4 h-4" />
               <span>Salvar Alterações</span>

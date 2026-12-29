@@ -131,10 +131,10 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
             <button
               type="button"
               onClick={onOpenBackupModal}
-              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 rounded-xl transition-colors shadow-2xs cursor-pointer"
+              className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-900/50 hover:bg-sky-100 dark:hover:bg-sky-900/60 rounded-xl transition-colors shadow-2xs cursor-pointer"
               title="Exportar dados e fotos selecionadas para arquivo JSON"
             >
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+              <ShieldCheck className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
               <span>Backup Seleções (JSON)</span>
             </button>
           )}
@@ -145,7 +145,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
             className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-300 bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 rounded-xl hover:bg-zinc-50 dark:hover:bg-zinc-700 transition-colors shadow-2xs cursor-pointer"
             title="Verificar novas seleções recebidas dos clientes"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${isSyncing ? 'animate-spin text-amber-500' : ''}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${isSyncing ? 'animate-spin text-sky-500' : ''}`} />
             <span>{isSyncing ? 'Sincronizando...' : 'Atualizar Seleções'}</span>
           </button>
 
@@ -185,7 +185,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <button
               onClick={() => onNavigate('clients')}
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 rounded-xl transition-all shadow-xs"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 rounded-xl transition-all shadow-xs"
             >
               <Users className="w-4 h-4" />
               Ver Clientes & Enviar Links
@@ -228,7 +228,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
                       >
                         {client.status}
                       </span>
-                      <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                      <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-sky-50 dark:bg-sky-950/60 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-800">
                         {client.chosenPhotoIds?.length || 0} Fotos
                       </span>
                     </div>
@@ -253,7 +253,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
                   <div className="flex flex-wrap items-center gap-2">
                     <button
                       onClick={() => handleCopyAllClientPrompts(client)}
-                      className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800 rounded-xl hover:bg-amber-100 dark:hover:bg-amber-900/60 transition-colors cursor-pointer"
+                      className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-3 py-2 sm:py-1.5 text-xs font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800 rounded-xl hover:bg-sky-100 dark:hover:bg-sky-900/60 transition-colors cursor-pointer"
                     >
                       <Copy className="w-3.5 h-3.5" />
                       <span>Copiar Todos os Prompts</span>
@@ -271,7 +271,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
 
                     <button
                       onClick={() => onNavigate('watermarked_photos')}
-                      className="w-full sm:w-auto flex items-center justify-center gap-1.5 px-3.5 py-2 sm:py-1.5 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-all shadow-xs cursor-pointer"
+                      className="w-full sm:w-auto flex items-center justify-center gap-1.5 px-3.5 py-2 sm:py-1.5 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-all shadow-xs cursor-pointer"
                     >
                       <ShieldAlert className="w-3.5 h-3.5" />
                       <span>5.1 Fotos com Marca D'água</span>
@@ -332,7 +332,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
                             </div>
 
                             <div className="p-2 sm:p-2.5 bg-white dark:bg-zinc-900 rounded-xl border border-zinc-200 dark:border-zinc-800">
-                              <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400 block mb-1">
+                              <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400 block mb-1">
                                 Prompt IA
                               </span>
                               <p className="text-[11px] sm:text-xs text-zinc-700 dark:text-zinc-300 font-mono line-clamp-3 sm:line-clamp-4 leading-snug select-all">
@@ -346,7 +346,7 @@ export const ChosenPhotosView: React.FC<ChosenPhotosViewProps> = ({
                         <div className="p-3 sm:p-4 pt-0 space-y-2">
                           <button
                             onClick={() => handleCopyPrompt(photo.prompt, photo.name, client.name)}
-                            className="w-full flex items-center justify-center gap-1.5 py-2 px-2.5 text-[11px] sm:text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-all shadow-xs cursor-pointer"
+                            className="w-full flex items-center justify-center gap-1.5 py-2 px-2.5 text-[11px] sm:text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-all shadow-xs cursor-pointer"
                           >
                             <Copy className="w-3.5 h-3.5" />
                             <span>Copiar Prompt</span>

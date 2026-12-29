@@ -228,7 +228,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
         {/* Modal Header */}
         <div className="flex items-center justify-between px-5 sm:px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-amber-50 dark:bg-amber-950/50 flex items-center justify-center text-amber-600 dark:text-amber-400 border border-amber-200/50 dark:border-amber-800/50">
+            <div className="w-9 h-9 rounded-xl bg-sky-50 dark:bg-sky-950/50 flex items-center justify-center text-sky-600 dark:text-sky-400 border border-sky-200/50 dark:border-sky-800/50">
               <SunMedium className="w-5 h-5" />
             </div>
             <div>
@@ -256,14 +256,14 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
             onClick={() => setActiveTab('theme')}
             className={`flex items-center gap-2 px-3.5 py-2.5 text-xs sm:text-sm font-semibold border-b-2 transition-all cursor-pointer ${
               activeTab === 'theme'
-                ? 'border-amber-500 text-amber-600 dark:text-amber-400'
+                ? 'border-sky-500 text-sky-600 dark:text-sky-400'
                 : 'border-transparent text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200'
             }`}
           >
             <Sun className="w-4 h-4" />
             <span>Aparência & Alto Contraste</span>
             {themeMode === 'high_contrast' && (
-              <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
+              <span className="w-2 h-2 rounded-full bg-sky-500 animate-pulse" />
             )}
           </button>
 
@@ -272,7 +272,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
             onClick={() => setActiveTab('api')}
             className={`flex items-center gap-2 px-3.5 py-2.5 text-xs sm:text-sm font-semibold border-b-2 transition-all cursor-pointer ${
               activeTab === 'api'
-                ? 'border-amber-500 text-amber-600 dark:text-amber-400'
+                ? 'border-sky-500 text-sky-600 dark:text-sky-400'
                 : 'border-transparent text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200'
             }`}
           >
@@ -302,7 +302,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                   onClick={() => handleSelectTheme('default')}
                   className={`relative flex items-start gap-3.5 p-4 border rounded-xl cursor-pointer transition-all ${
                     themeMode === 'default'
-                      ? 'border-amber-500 bg-amber-50/50 dark:bg-amber-950/20 ring-2 ring-amber-500/20'
+                      ? 'border-sky-500 bg-sky-50/50 dark:bg-sky-950/20 ring-2 ring-sky-500/20'
                       : 'border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 hover:border-zinc-300 dark:hover:border-zinc-700'
                   }`}
                 >
@@ -323,7 +323,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                         Tema Padrão do Sistema
                       </span>
                       {themeMode === 'default' && (
-                        <Check className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                        <Check className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                       )}
                     </div>
                     <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1 leading-relaxed">
@@ -337,7 +337,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                   onClick={() => handleSelectTheme('high_contrast')}
                   className={`relative flex items-start gap-3.5 p-4 border rounded-xl cursor-pointer transition-all ${
                     themeMode === 'high_contrast'
-                      ? 'border-black dark:border-white bg-amber-500/10 ring-2 ring-amber-500/30 shadow-md'
+                      ? 'border-black dark:border-white bg-sky-500/10 ring-2 ring-sky-500/30 shadow-md'
                       : 'border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 hover:border-zinc-300 dark:hover:border-zinc-700'
                   }`}
                 >
@@ -350,7 +350,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                     className="sr-only"
                   />
                   <div className="w-9 h-9 rounded-xl bg-black text-white flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
-                    <SunMedium className="w-5 h-5 text-amber-400" />
+                    <SunMedium className="w-5 h-5 text-sky-400" />
                   </div>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -358,12 +358,12 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                         <span className="text-sm font-bold text-zinc-900 dark:text-zinc-100">
                           Alto Contraste (Luz Solar Intensa)
                         </span>
-                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500 text-white">
+                        <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-sky-500 text-white">
                           Outdoor / Sol Forte
                         </span>
                       </div>
                       {themeMode === 'high_contrast' && (
-                        <Check className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                        <Check className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                       )}
                     </div>
                     <p className="text-xs text-zinc-600 dark:text-zinc-300 mt-1 leading-relaxed font-medium">
@@ -374,11 +374,11 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
               </div>
 
               {/* Informative Outdoor Accessibility Card */}
-              <div className="p-3.5 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 rounded-xl flex items-start gap-2.5 text-xs text-amber-900 dark:text-amber-200">
-                <Sun className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5" />
+              <div className="p-3.5 bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-800/60 rounded-xl flex items-start gap-2.5 text-xs text-sky-900 dark:text-sky-200">
+                <Sun className="w-4 h-4 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
                 <div className="space-y-1">
                   <p className="font-semibold">Acessibilidade para Ensaios Externos</p>
-                  <p className="text-[11px] text-amber-800 dark:text-amber-300 leading-relaxed">
+                  <p className="text-[11px] text-sky-800 dark:text-sky-300 leading-relaxed">
                     A pré-visualização acima é aplicada imediatamente ao selecionar a opção. Ao clicar em <strong>Salvar Configurações</strong>, sua preferência fica gravada para todas as sessões no seu navegador.
                   </p>
                 </div>
@@ -400,7 +400,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                     value={apiKey}
                     onChange={(e) => setApiKey(e.target.value)}
                     placeholder="AIzaSy..."
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800/80 border border-zinc-300 dark:border-zinc-700 rounded-xl text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 transition-all font-mono"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800/80 border border-zinc-300 dark:border-zinc-700 rounded-xl text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500 transition-all font-mono"
                   />
                   <button
                     type="button"
@@ -416,7 +416,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                     href="https://aistudio.google.com/app/apikey"
                     target="_blank"
                     rel="noreferrer"
-                    className="text-amber-600 dark:text-amber-400 hover:underline inline-flex items-center gap-0.5 font-medium"
+                    className="text-sky-600 dark:text-sky-400 hover:underline inline-flex items-center gap-0.5 font-medium"
                   >
                     aistudio.google.com <ExternalLink className="w-3 h-3 inline" />
                   </a>
@@ -432,7 +432,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                   <label
                     className={`relative flex flex-col p-3.5 border rounded-xl cursor-pointer transition-all ${
                       keyTier === 'Gratuito'
-                        ? 'border-amber-500 bg-amber-50/50 dark:bg-amber-950/20 ring-1 ring-amber-500'
+                        ? 'border-sky-500 bg-sky-50/50 dark:bg-sky-950/20 ring-1 ring-sky-500'
                         : 'border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 hover:border-zinc-300 dark:hover:border-zinc-700'
                     }`}
                   >
@@ -449,7 +449,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                         Gratuito
                       </span>
                       {keyTier === 'Gratuito' && (
-                        <Check className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                        <Check className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                       )}
                     </div>
                     <span className="text-xs text-zinc-500 dark:text-zinc-400">
@@ -460,7 +460,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                   <label
                     className={`relative flex flex-col p-3.5 border rounded-xl cursor-pointer transition-all ${
                       keyTier === 'Pago'
-                        ? 'border-amber-500 bg-amber-50/50 dark:bg-amber-950/20 ring-1 ring-amber-500'
+                        ? 'border-sky-500 bg-sky-50/50 dark:bg-sky-950/20 ring-1 ring-sky-500'
                         : 'border-zinc-200 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 hover:border-zinc-300 dark:hover:border-zinc-700'
                     }`}
                   >
@@ -477,10 +477,10 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
                         <span className="text-sm font-semibold text-zinc-900 dark:text-zinc-100">
                           Pago / Pay-as-you-go
                         </span>
-                        <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                        <Sparkles className="w-3.5 h-3.5 text-sky-500" />
                       </div>
                       {keyTier === 'Pago' && (
-                        <Check className="w-4 h-4 text-amber-600 dark:text-amber-400" />
+                        <Check className="w-4 h-4 text-sky-600 dark:text-sky-400" />
                       )}
                     </div>
                     <span className="text-xs text-zinc-500 dark:text-zinc-400">
@@ -517,7 +517,7 @@ export const ApiSettingsModal: React.FC<ApiSettingsModalProps> = ({ isOpen, onCl
               </button>
               <button
                 type="submit"
-                className="px-5 py-2 text-sm font-bold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-colors shadow-xs cursor-pointer"
+                className="px-5 py-2 text-sm font-bold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-colors shadow-xs cursor-pointer"
               >
                 Salvar Configurações
               </button>

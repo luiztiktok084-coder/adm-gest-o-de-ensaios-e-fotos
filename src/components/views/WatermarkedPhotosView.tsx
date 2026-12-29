@@ -209,7 +209,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h1 className="text-xl font-bold text-zinc-900 dark:text-zinc-100 tracking-tight flex items-center gap-2">
-            <ShieldAlert className="w-5 h-5 text-amber-500" />
+            <ShieldAlert className="w-5 h-5 text-sky-500" />
             5.1 Fotos com Marca D'água (Aprovação de Prévias)
           </h1>
           <p className="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
@@ -225,7 +225,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
             className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-300 bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 rounded-xl hover:bg-zinc-50 dark:hover:bg-zinc-700 transition-colors shadow-2xs cursor-pointer"
             title="Atualizar respostas de aprovação do cliente"
           >
-            <RefreshCw className={`w-3.5 h-3.5 ${isSyncing ? 'animate-spin text-amber-500' : ''}`} />
+            <RefreshCw className={`w-3.5 h-3.5 ${isSyncing ? 'animate-spin text-sky-500' : ''}`} />
             <span>{isSyncing ? 'Sincronizando...' : 'Atualizar Respostas'}</span>
           </button>
         </div>
@@ -247,7 +247,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
         <select
           value={selectedClientId}
           onChange={(e) => setSelectedClientId(e.target.value)}
-          className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500 font-medium"
+          className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500 font-medium"
         >
           {clients.map((c) => {
             const wmCount = c.watermarkedPhotos?.length || 0;
@@ -267,7 +267,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {/* Watermark Config Card */}
             <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl p-4 sm:p-5 shadow-2xs space-y-3">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-amber-400">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
                 <Type className="w-4 h-4" />
                 <span>Texto da Marca D'água</span>
               </div>
@@ -285,7 +285,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                 <button
                   type="button"
                   onClick={handleSaveWatermarkText}
-                  className="px-3.5 py-2 text-xs font-bold bg-amber-600 hover:bg-amber-700 text-white rounded-xl transition-all shadow-xs cursor-pointer"
+                  className="px-3.5 py-2 text-xs font-bold bg-sky-600 hover:bg-sky-700 text-white rounded-xl transition-all shadow-xs cursor-pointer"
                 >
                   Salvar
                 </button>
@@ -304,7 +304,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                   currentClient.proofStatus === 'Aprovado'
                     ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
                     : currentClient.proofStatus === 'Ajustes solicitados'
-                    ? 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                    ? 'bg-sky-100 text-sky-800 dark:bg-sky-950 dark:text-sky-300'
                     : 'bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300'
                 }`}>
                   {currentClient.proofStatus || 'Aguardando envio'}
@@ -318,7 +318,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
               </div>
               <div className="flex items-center justify-between text-xs">
                 <span className="text-zinc-500">Com pedidos de ajuste:</span>
-                <span className="font-bold text-amber-600 dark:text-amber-400">
+                <span className="font-bold text-sky-600 dark:text-sky-400">
                   {feedbackCount} fotos
                 </span>
               </div>
@@ -337,7 +337,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                   className="flex items-center justify-center gap-1.5 py-2 px-2.5 text-xs font-semibold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 rounded-xl transition-all shadow-2xs cursor-pointer"
                   title="Copiar link para a área de transferência"
                 >
-                  <Copy className="w-3.5 h-3.5 text-amber-500" />
+                  <Copy className="w-3.5 h-3.5 text-sky-500" />
                   <span>Copiar Link</span>
                 </button>
 
@@ -348,7 +348,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                   className="flex items-center justify-center gap-1.5 py-2 px-2.5 text-xs font-semibold text-zinc-800 dark:text-zinc-200 bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 rounded-xl transition-all shadow-2xs cursor-pointer"
                   title="Abrir página de aprovação em nova aba"
                 >
-                  <ExternalLink className="w-3.5 h-3.5 text-amber-500" />
+                  <ExternalLink className="w-3.5 h-3.5 text-sky-500" />
                   <span>Abrir Link</span>
                 </a>
               </div>
@@ -367,27 +367,27 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
           <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl shadow-2xs overflow-hidden">
             <div className="px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/30 flex items-center justify-between">
               <h3 className="text-sm font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <UploadCloud className="w-4 h-4 text-amber-600" />
+                <UploadCloud className="w-4 h-4 text-sky-600" />
                 Upload das Fotos Prontas com IA para Aprovação ({currentClient.name})
               </h3>
-              <span className="text-[11px] font-medium text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/60 px-2 py-0.5 rounded-full">
+              <span className="text-[11px] font-medium text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/60 px-2 py-0.5 rounded-full">
                 Recebe marca d'água automática
               </span>
             </div>
 
             <form onSubmit={handleUploadWatermarkedImages} className="p-4 sm:p-6 space-y-5">
               {/* File Drop Area */}
-              <div className="relative border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-amber-500 dark:hover:border-amber-500 rounded-2xl p-6 text-center bg-zinc-50/50 dark:bg-zinc-800/30 transition-all flex flex-col items-center justify-center min-h-[140px]">
+              <div className="relative border-2 border-dashed border-zinc-300 dark:border-zinc-700 hover:border-sky-500 dark:hover:border-sky-500 rounded-2xl p-6 text-center bg-zinc-50/50 dark:bg-zinc-800/30 transition-all flex flex-col items-center justify-center min-h-[140px]">
                 {isProcessingUpload ? (
                   <div className="flex flex-col items-center justify-center gap-2 py-4">
-                    <Loader2 className="w-6 h-6 text-amber-600 animate-spin" />
+                    <Loader2 className="w-6 h-6 text-sky-600 animate-spin" />
                     <p className="text-xs font-medium text-zinc-600 dark:text-zinc-400">
                       Processando e otimizando fotos...
                     </p>
                   </div>
                 ) : (
                   <>
-                    <div className="w-10 h-10 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-2">
+                    <div className="w-10 h-10 rounded-full bg-sky-100 dark:bg-sky-950/70 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-2">
                       <ImageIcon className="w-5 h-5" />
                     </div>
                     <p className="text-xs sm:text-sm font-semibold text-zinc-800 dark:text-zinc-200">
@@ -461,7 +461,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                 <button
                   type="submit"
                   disabled={isProcessingUpload}
-                  className="px-5 py-2.5 text-xs font-bold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 disabled:opacity-50 rounded-xl transition-all shadow-xs flex items-center gap-2 cursor-pointer"
+                  className="px-5 py-2.5 text-xs font-bold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 disabled:opacity-50 rounded-xl transition-all shadow-xs flex items-center gap-2 cursor-pointer"
                 >
                   <UploadCloud className="w-4 h-4" />
                   <span>Vincular Fotos à Prévia do Cliente</span>
@@ -514,7 +514,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                       key={photo.id || index}
                       className={`bg-zinc-50 dark:bg-zinc-800/50 border rounded-2xl overflow-hidden flex flex-col justify-between shadow-xs transition-all hover:shadow-md ${
                         isApproved
-                          ? 'border-amber-500 ring-2 ring-amber-500/20'
+                          ? 'border-sky-500 ring-2 ring-sky-500/20'
                           : 'border-zinc-200 dark:border-zinc-800'
                       }`}
                     >
@@ -544,7 +544,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                               #{index + 1}
                             </span>
                             {isApproved && (
-                              <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-amber-500 text-zinc-950 shadow-xs flex items-center gap-1">
+                              <span className="text-[10px] font-bold px-2 py-0.5 rounded-md bg-sky-500 text-zinc-950 shadow-xs flex items-center gap-1">
                                 <Check className="w-3 h-3 stroke-[3]" />
                                 Aprovada
                               </span>
@@ -556,7 +556,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                             <button
                               type="button"
                               onClick={() => setPreviewPhoto(photo)}
-                              className="p-1.5 bg-black/70 hover:bg-amber-500 text-white hover:text-zinc-950 rounded-lg backdrop-blur-xs transition-colors cursor-pointer shadow-md"
+                              className="p-1.5 bg-black/70 hover:bg-sky-500 text-white hover:text-zinc-950 rounded-lg backdrop-blur-xs transition-colors cursor-pointer shadow-md"
                               title="Ampliar foto com marca d'água"
                             >
                               <Eye className="w-3.5 h-3.5" />
@@ -592,7 +592,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                                 Aprovada
                               </span>
                             ) : hasFeedback ? (
-                              <span className="text-[11px] font-bold text-amber-600 dark:text-amber-400 flex items-center gap-1">
+                              <span className="text-[11px] font-bold text-sky-600 dark:text-sky-400 flex items-center gap-1">
                                 <AlertTriangle className="w-3.5 h-3.5" />
                                 Ajuste Solicitado
                               </span>
@@ -605,8 +605,8 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
 
                           {/* Client Feedback text */}
                           {hasFeedback ? (
-                            <div className="p-2.5 bg-amber-50 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-900/60 rounded-xl space-y-1">
-                              <span className="text-[10px] font-bold text-amber-800 dark:text-amber-300 flex items-center gap-1 uppercase tracking-wider">
+                            <div className="p-2.5 bg-sky-50 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-900/60 rounded-xl space-y-1">
+                              <span className="text-[10px] font-bold text-sky-800 dark:text-sky-300 flex items-center gap-1 uppercase tracking-wider">
                                 <Edit3 className="w-3 h-3" />
                                 Pedido de Correção do Cliente:
                               </span>
@@ -650,7 +650,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
                 <h3 className="text-sm sm:text-base font-bold text-white truncate">
                   {previewPhoto.name}
                 </h3>
-                <span className="text-[11px] text-amber-400 font-medium block">
+                <span className="text-[11px] text-sky-400 font-medium block">
                   Visualização com Marca D'água Ativa
                 </span>
               </div>
@@ -686,7 +686,7 @@ export const WatermarkedPhotosView: React.FC<WatermarkedPhotosViewProps> = ({
             {/* Client Notes footer */}
             {previewPhoto.clientFeedback && (
               <div className="p-4 bg-zinc-900 border-t border-zinc-800">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block mb-1">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-sky-400 block mb-1">
                   Correção solicitada pelo cliente:
                 </span>
                 <p className="text-xs text-zinc-200">

@@ -59,7 +59,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
     return (
       <div className="min-h-screen bg-zinc-950 flex items-center justify-center text-white">
         <div className="text-center space-y-3">
-          <div className="w-10 h-10 border-3 border-amber-500 border-t-transparent rounded-full animate-spin mx-auto" />
+          <div className="w-10 h-10 border-3 border-sky-500 border-t-transparent rounded-full animate-spin mx-auto" />
           <p className="text-sm font-medium text-zinc-400">Carregando sua galeria de entrega...</p>
         </div>
       </div>
@@ -131,11 +131,11 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
   };
 
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100 font-sans selection:bg-amber-500 selection:text-black">
+    <div className="min-h-screen bg-zinc-950 text-zinc-100 font-sans selection:bg-sky-500 selection:text-black">
       {/* Header */}
       <header className="sticky top-0 z-30 bg-zinc-900/90 backdrop-blur-md border-b border-zinc-800/80 px-4 sm:px-8 py-3.5 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-xl bg-amber-600 flex items-center justify-center text-white shadow-xs">
+          <div className="w-9 h-9 rounded-xl bg-sky-600 flex items-center justify-center text-white shadow-xs">
             <Camera className="w-5 h-5" />
           </div>
           <div>
@@ -143,7 +143,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
               StudioPhoto • Entrega Final do Ensaio
             </h2>
             <p className="text-[11px] text-zinc-400">
-              Cliente: <span className="text-amber-400 font-medium">{client.name}</span>
+              Cliente: <span className="text-sky-400 font-medium">{client.name}</span>
             </p>
           </div>
         </div>
@@ -151,7 +151,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
         <button
           onClick={handleDownloadAllZip}
           disabled={isZipping || finalPhotos.length === 0}
-          className="flex items-center gap-2 px-4 py-2 text-xs font-bold text-zinc-950 bg-amber-500 hover:bg-amber-400 disabled:opacity-50 rounded-xl transition-all shadow-md cursor-pointer"
+          className="flex items-center gap-2 px-4 py-2 text-xs font-bold text-zinc-950 bg-sky-500 hover:bg-sky-400 disabled:opacity-50 rounded-xl transition-all shadow-md cursor-pointer"
         >
           <Download className="w-4 h-4" />
           <span className="hidden sm:inline">
@@ -177,14 +177,14 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
           <p className="text-xs sm:text-base text-zinc-400 max-w-2xl mx-auto leading-relaxed">
             Aqui está a coleção final de imagens em alta definição do seu{' '}
             <strong className="text-zinc-200">{client.contractedSession}</strong>.
-            Você pode baixar individualmente cada foto ou clicar no botão abaixo para baixar o pacote completo compactado em <strong className="text-amber-400">.ZIP</strong>.
+            Você pode baixar individualmente cada foto ou clicar no botão abaixo para baixar o pacote completo compactado em <strong className="text-sky-400">.ZIP</strong>.
           </p>
 
           <div className="pt-2">
             <button
               onClick={handleDownloadAllZip}
               disabled={isZipping || finalPhotos.length === 0}
-              className="inline-flex items-center gap-2.5 px-6 py-3.5 text-sm font-bold text-zinc-950 bg-amber-500 hover:bg-amber-400 disabled:opacity-50 rounded-2xl shadow-xl shadow-amber-500/10 transition-all hover:scale-102 cursor-pointer"
+              className="inline-flex items-center gap-2.5 px-6 py-3.5 text-sm font-bold text-zinc-950 bg-sky-500 hover:bg-sky-400 disabled:opacity-50 rounded-2xl shadow-xl shadow-sky-500/10 transition-all hover:scale-102 cursor-pointer"
             >
               <Download className="w-5 h-5" />
               <span>{isZipping ? zipProgress || 'Compactando...' : 'Baixar Todas as Fotos (.ZIP)'}</span>
@@ -234,7 +234,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
                       #{idx + 1}
                     </div>
 
-                    <div className="absolute bottom-2 sm:bottom-3 right-2 sm:right-3 p-1.5 sm:p-2 rounded-xl bg-black/70 text-white hover:bg-amber-500 hover:text-zinc-950 backdrop-blur-xs opacity-90 sm:opacity-0 group-hover:opacity-100 transition-all shadow-md">
+                    <div className="absolute bottom-2 sm:bottom-3 right-2 sm:right-3 p-1.5 sm:p-2 rounded-xl bg-black/70 text-white hover:bg-sky-500 hover:text-zinc-950 backdrop-blur-xs opacity-90 sm:opacity-0 group-hover:opacity-100 transition-all shadow-md">
                       <Eye className="w-3.5 sm:w-4 h-3.5 sm:h-4" />
                     </div>
                   </div>
@@ -248,7 +248,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
                       type="button"
                       onClick={() => handleDownloadSingleImageClick(photo.id, photo.imageUrl, photo.name || `Foto_${idx + 1}.jpg`)}
                       disabled={downloadingPhotoId === photo.id}
-                      className="flex items-center justify-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-semibold text-zinc-950 bg-amber-500 hover:bg-amber-400 disabled:opacity-60 rounded-xl transition-colors shadow-2xs shrink-0 cursor-pointer"
+                      className="flex items-center justify-center gap-1 sm:gap-1.5 px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-semibold text-zinc-950 bg-sky-500 hover:bg-sky-400 disabled:opacity-60 rounded-xl transition-colors shadow-2xs shrink-0 cursor-pointer"
                     >
                       <Download className={`w-3.5 h-3.5 ${downloadingPhotoId === photo.id ? 'animate-bounce' : ''}`} />
                       <span>{downloadingPhotoId === photo.id ? 'Baixando...' : 'Baixar'}</span>
@@ -269,7 +269,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
                   ? 'bg-emerald-950/95 border-emerald-500/50 text-emerald-200'
                   : toastMessage.type === 'error'
                   ? 'bg-rose-950/95 border-rose-500/50 text-rose-200'
-                  : 'bg-zinc-900/95 border-amber-500/50 text-zinc-200'
+                  : 'bg-zinc-900/95 border-sky-500/50 text-zinc-200'
               }`}
             >
               {toastMessage.type === 'success' ? (
@@ -277,7 +277,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
               ) : toastMessage.type === 'error' ? (
                 <AlertCircle className="w-4 h-4 text-rose-400 shrink-0" />
               ) : (
-                <Sparkles className="w-4 h-4 text-amber-400 shrink-0" />
+                <Sparkles className="w-4 h-4 text-sky-400 shrink-0" />
               )}
               <span>{toastMessage.text}</span>
             </div>
@@ -299,7 +299,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
                   <h3 className="text-sm sm:text-base font-bold text-white">
                     {previewPhoto.name || 'Foto Final'}
                   </h3>
-                  <span className="text-xs text-amber-400 font-medium">
+                  <span className="text-xs text-sky-400 font-medium">
                     Alta Resolução • Proporção 3:4
                   </span>
                 </div>
@@ -328,7 +328,7 @@ export const PublicDeliveryPage: React.FC<PublicDeliveryPageProps> = ({ token })
                   type="button"
                   onClick={() => handleDownloadSingleImageClick(previewPhoto.id, previewPhoto.imageUrl, previewPhoto.name || 'Foto_Final.jpg')}
                   disabled={downloadingPhotoId === previewPhoto.id}
-                  className="flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-zinc-950 bg-amber-500 hover:bg-amber-400 disabled:opacity-60 shadow-md transition-all cursor-pointer w-full sm:w-auto"
+                  className="flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-zinc-950 bg-sky-500 hover:bg-sky-400 disabled:opacity-60 shadow-md transition-all cursor-pointer w-full sm:w-auto"
                 >
                   <Download className={`w-4 h-4 ${downloadingPhotoId === previewPhoto.id ? 'animate-bounce' : ''}`} />
                   <span>{downloadingPhotoId === previewPhoto.id ? 'Baixando Foto...' : 'Baixar Esta Foto Agora'}</span>

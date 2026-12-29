@@ -291,13 +291,13 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
               onClick={() => openEditCategoryModal(selectedCategory)}
               className="flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-zinc-700 dark:text-zinc-200 bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-50 dark:hover:bg-zinc-700 rounded-xl transition-all shadow-2xs cursor-pointer"
             >
-              <Pencil className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+              <Pencil className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
               Editar Categoria
             </button>
 
             <button
               onClick={() => onNavigate('upload_models')}
-              className="flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-all shadow-xs w-fit cursor-pointer"
+              className="flex items-center gap-2 px-3.5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-all shadow-xs w-fit cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               Adicionar Fotos Modelo
@@ -314,7 +314,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
           />
           <div className="relative p-6 sm:p-8 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-transparent flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-400 bg-amber-950/70 px-2.5 py-1 rounded-md border border-amber-800/80">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-sky-400 bg-sky-950/70 px-2.5 py-1 rounded-md border border-sky-800/80">
                 Galeria da Categoria
               </span>
               <h1 className="text-2xl sm:text-3xl font-bold mt-2 tracking-tight">
@@ -331,7 +331,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
             <button
               type="button"
               onClick={() => openEditCategoryModal(selectedCategory)}
-              className="self-start sm:self-auto flex items-center gap-2 px-3 py-1.5 bg-black/60 hover:bg-amber-600 border border-white/20 rounded-xl text-xs font-semibold text-white backdrop-blur-xs transition-colors cursor-pointer"
+              className="self-start sm:self-auto flex items-center gap-2 px-3 py-1.5 bg-black/60 hover:bg-sky-600 border border-white/20 rounded-xl text-xs font-semibold text-white backdrop-blur-xs transition-colors cursor-pointer"
             >
               <Pencil className="w-3.5 h-3.5" />
               <span>Editar Dados da Categoria</span>
@@ -342,7 +342,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
         {/* Photos Grid */}
         {categoryPhotos.length === 0 ? (
           <div className="text-center py-16 px-4 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl space-y-3">
-            <div className="w-12 h-12 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center mx-auto">
+            <div className="w-12 h-12 rounded-full bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center mx-auto">
               <ImageIcon className="w-6 h-6" />
             </div>
             <h3 className="text-base font-semibold text-zinc-800 dark:text-zinc-200">
@@ -353,7 +353,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
             </p>
             <button
               onClick={() => onNavigate('upload_models')}
-              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 rounded-xl transition-all shadow-xs mt-2 cursor-pointer"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 rounded-xl transition-all shadow-xs mt-2 cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               Cadastrar Primeira Foto Modelo
@@ -378,7 +378,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     <button
                       type="button"
                       onClick={(e) => openEditPhotoModal(photo, e)}
-                      className="p-1.5 bg-black/70 hover:bg-amber-600 text-white rounded-lg backdrop-blur-xs transition-colors cursor-pointer"
+                      className="p-1.5 bg-black/70 hover:bg-sky-600 text-white rounded-lg backdrop-blur-xs transition-colors cursor-pointer"
                       title="Editar foto modelo"
                     >
                       <Pencil className="w-3.5 h-3.5" />
@@ -403,7 +403,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     <button
                       type="button"
                       onClick={(e) => openEditPhotoModal(photo, e)}
-                      className="text-[11px] sm:text-xs text-amber-600 dark:text-amber-400 hover:underline font-semibold shrink-0 cursor-pointer hidden sm:flex items-center gap-1"
+                      className="text-[11px] sm:text-xs text-sky-600 dark:text-sky-400 hover:underline font-semibold shrink-0 cursor-pointer hidden sm:flex items-center gap-1"
                     >
                       <Pencil className="w-3 h-3" />
                       Editar
@@ -425,15 +425,15 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                       onClick={() => handleCopyPrompt(photo.prompt, photo.name)}
                       className="flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-semibold text-zinc-700 dark:text-zinc-200 bg-zinc-100 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 rounded-xl transition-colors cursor-pointer"
                     >
-                      <Copy className="w-3 h-3 text-amber-600 dark:text-amber-400" />
+                      <Copy className="w-3 h-3 text-sky-600 dark:text-sky-400" />
                       <span>Copiar Prompt</span>
                     </button>
                     <button
                       type="button"
                       onClick={(e) => openEditPhotoModal(photo, e)}
-                      className="flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-amber-200 dark:border-amber-800/80 rounded-xl transition-colors cursor-pointer"
+                      className="flex items-center justify-center gap-1 sm:gap-1.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/60 dark:hover:bg-sky-900/60 border border-sky-200 dark:border-sky-800/80 rounded-xl transition-colors cursor-pointer"
                     >
-                      <Pencil className="w-3 h-3 text-amber-600 dark:text-amber-400" />
+                      <Pencil className="w-3 h-3 text-sky-600 dark:text-sky-400" />
                       <span>Editar</span>
                     </button>
                   </div>
@@ -455,7 +455,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
             >
               <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
                 <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                  <Pencil className="w-4 h-4 text-amber-600" />
+                  <Pencil className="w-4 h-4 text-sky-600" />
                   Editar Categoria: {editingCategory.name}
                 </h2>
                 <button
@@ -478,7 +478,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     value={editCatName}
                     onChange={(e) => setEditCatName(e.target.value)}
                     placeholder="Ex: Ensaio Gestante, Corporativo..."
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -491,7 +491,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     value={editCatDescription}
                     onChange={(e) => setEditCatDescription(e.target.value)}
                     placeholder="Descreva o conceito visual, estilo e proposta da categoria..."
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -513,7 +513,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   )}
                   <div className="flex items-center gap-2 mb-2">
                     <label className="flex items-center gap-2 px-3 py-2 text-xs font-semibold bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 rounded-xl cursor-pointer transition-colors">
-                      {isProcessingEditCover ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-amber-600" />}
+                      {isProcessingEditCover ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-sky-600" />}
                       <span>Fazer upload de nova capa</span>
                       <input
                         type="file"
@@ -528,7 +528,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     value={editCatCoverUrl.startsWith('data:') ? '' : editCatCoverUrl}
                     onChange={(e) => setEditCatCoverUrl(e.target.value)}
                     placeholder="Ou cole a URL direta: https://images.unsplash.com/..."
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -542,7 +542,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   </button>
                   <button
                     type="submit"
-                    className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                    className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                   >
                     <Check className="w-4 h-4" />
                     <span>Salvar Alterações</span>
@@ -565,7 +565,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
             >
               <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
                 <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                  <Pencil className="w-4 h-4 text-amber-600" />
+                  <Pencil className="w-4 h-4 text-sky-600" />
                   Editar Foto Modelo
                 </h2>
                 <button
@@ -589,7 +589,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                       value={editPhotoName}
                       onChange={(e) => setEditPhotoName(e.target.value)}
                       placeholder="Ex: Silhueta Gestante Golden Hour"
-                      className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                      className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                     />
                   </div>
 
@@ -600,7 +600,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     <select
                       value={editPhotoCategoryId}
                       onChange={(e) => setEditPhotoCategoryId(e.target.value)}
-                      className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                      className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                     >
                       {categories.map((c) => (
                         <option key={c.id} value={c.id}>
@@ -624,7 +624,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
 
                   <div className="flex items-center gap-3">
                     <label className="flex items-center gap-2 px-3 py-2 text-xs font-semibold bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 rounded-xl cursor-pointer transition-colors">
-                      {isProcessingEditPhoto ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-amber-600" />}
+                      {isProcessingEditPhoto ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-sky-600" />}
                       <span>Trocar imagem por arquivo</span>
                       <input
                         type="file"
@@ -647,13 +647,13 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     value={editPhotoPrompt}
                     onChange={(e) => setEditPhotoPrompt(e.target.value)}
                     placeholder="Prompt de geração..."
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm font-mono text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm font-mono text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                   />
 
                   {/* Gemini Helper in Edit */}
-                  <div className="p-3 bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 rounded-xl space-y-2">
-                    <div className="flex items-center gap-1.5 text-xs font-semibold text-amber-800 dark:text-amber-300">
-                      <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                  <div className="p-3 bg-sky-50/60 dark:bg-sky-950/20 border border-sky-200/70 dark:border-sky-900/50 rounded-xl space-y-2">
+                    <div className="flex items-center gap-1.5 text-xs font-semibold text-sky-800 dark:text-sky-300">
+                      <Sparkles className="w-3.5 h-3.5 text-sky-500" />
                       <span>Refinar prompt com Gemini AI</span>
                     </div>
                     <div className="flex gap-2">
@@ -662,13 +662,13 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                         value={editPhotoConcept}
                         onChange={(e) => setEditPhotoConcept(e.target.value)}
                         placeholder="Ex: Adicionar iluminação suave de estúdio e fundo escuro..."
-                        className="flex-1 px-3 py-1.5 text-xs bg-white dark:bg-zinc-800 border border-amber-200 dark:border-amber-800 rounded-lg text-zinc-900 dark:text-zinc-100 focus:outline-hidden"
+                        className="flex-1 px-3 py-1.5 text-xs bg-white dark:bg-zinc-800 border border-sky-200 dark:border-sky-800 rounded-lg text-zinc-900 dark:text-zinc-100 focus:outline-hidden"
                       />
                       <button
                         type="button"
                         disabled={isGeneratingEditPrompt}
                         onClick={handleGeneratePromptForEdit}
-                        className="px-3 py-1.5 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 disabled:opacity-50 rounded-lg transition-all shadow-2xs shrink-0 flex items-center gap-1 cursor-pointer"
+                        className="px-3 py-1.5 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 disabled:opacity-50 rounded-lg transition-all shadow-2xs shrink-0 flex items-center gap-1 cursor-pointer"
                       >
                         {isGeneratingEditPrompt ? (
                           <>
@@ -696,7 +696,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   </button>
                   <button
                     type="submit"
-                    className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                    className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                   >
                     <Check className="w-4 h-4" />
                     <span>Salvar Foto Modelo</span>
@@ -738,7 +738,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
 
         <button
           onClick={() => setIsCreateModalOpen(true)}
-          className="flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-all shadow-xs w-fit cursor-pointer"
+          className="flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-all shadow-xs w-fit cursor-pointer"
         >
           <FolderPlus className="w-4 h-4" />
           <span>Cadastrar Nova Categoria</span>
@@ -754,7 +754,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
             <div
               key={cat.id}
               onClick={() => setSelectedCategory(cat)}
-              className="group cursor-pointer bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-amber-500/80 rounded-2xl overflow-hidden shadow-2xs hover:shadow-lg transition-all flex flex-col justify-between"
+              className="group cursor-pointer bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-sky-500/80 rounded-2xl overflow-hidden shadow-2xs hover:shadow-lg transition-all flex flex-col justify-between"
             >
               {/* Cover Image */}
               <div>
@@ -771,7 +771,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                     <button
                       type="button"
                       onClick={(e) => openEditCategoryModal(cat, e)}
-                      className="p-1.5 text-white bg-black/60 hover:bg-amber-600 rounded-lg backdrop-blur-xs transition-colors cursor-pointer"
+                      className="p-1.5 text-white bg-black/60 hover:bg-sky-600 rounded-lg backdrop-blur-xs transition-colors cursor-pointer"
                       title="Editar categoria"
                     >
                       <Pencil className="w-3.5 h-3.5" />
@@ -799,7 +799,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                 {/* Content */}
                 <div className="p-5">
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="text-base font-bold text-zinc-900 dark:text-zinc-100 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
+                    <h3 className="text-base font-bold text-zinc-900 dark:text-zinc-100 group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors">
                       {cat.name}
                     </h3>
                   </div>
@@ -815,13 +815,13 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   <button
                     type="button"
                     onClick={(e) => openEditCategoryModal(cat, e)}
-                    className="text-xs font-semibold text-zinc-600 dark:text-zinc-400 hover:text-amber-600 dark:hover:text-amber-400 flex items-center gap-1.5 py-1 px-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
+                    className="text-xs font-semibold text-zinc-600 dark:text-zinc-400 hover:text-sky-600 dark:hover:text-sky-400 flex items-center gap-1.5 py-1 px-2 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
                   >
                     <Pencil className="w-3 h-3" />
                     <span>Editar</span>
                   </button>
 
-                  <div className="flex items-center gap-1 text-xs font-semibold text-amber-600 dark:text-amber-400 group-hover:translate-x-1 transition-transform">
+                  <div className="flex items-center gap-1 text-xs font-semibold text-sky-600 dark:text-sky-400 group-hover:translate-x-1 transition-transform">
                     <span>Abrir Galeria</span>
                     <span>→</span>
                   </div>
@@ -844,7 +844,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
           >
             <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
               <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <FolderPlus className="w-5 h-5 text-amber-600" />
+                <FolderPlus className="w-5 h-5 text-sky-600" />
                 Cadastrar Categoria de Ensaio
               </h2>
               <button
@@ -867,7 +867,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   value={newCatName}
                   onChange={(e) => setNewCatName(e.target.value)}
                   placeholder="Ex: Ensaio Gestante, Corporativo, Pré-Wedding..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -880,7 +880,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   value={newCatDescription}
                   onChange={(e) => setNewCatDescription(e.target.value)}
                   placeholder="Descreva a estética, iluminação, paleta de cores ou conceito deste tipo de ensaio..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -902,7 +902,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                 ) : (
                   <div className="flex items-center gap-2 mb-2">
                     <label className="flex items-center gap-2 px-3 py-2 text-xs font-semibold bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 rounded-xl cursor-pointer transition-colors">
-                      {isProcessingCover ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-amber-600" />}
+                      {isProcessingCover ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-sky-600" />}
                       <span>Fazer upload de foto</span>
                       <input
                         type="file"
@@ -918,7 +918,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   value={newCatCoverUrl.startsWith('data:') ? '' : newCatCoverUrl}
                   onChange={(e) => setNewCatCoverUrl(e.target.value)}
                   placeholder="Ou cole a URL: https://images.unsplash.com/..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -932,7 +932,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                  className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                 >
                   <Plus className="w-4 h-4" />
                   <span>Salvar Categoria</span>
@@ -955,7 +955,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
           >
             <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
               <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <Pencil className="w-4 h-4 text-amber-600" />
+                <Pencil className="w-4 h-4 text-sky-600" />
                 Editar Categoria: {editingCategory.name}
               </h2>
               <button
@@ -978,7 +978,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   value={editCatName}
                   onChange={(e) => setEditCatName(e.target.value)}
                   placeholder="Ex: Ensaio Gestante, Corporativo..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -991,7 +991,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   value={editCatDescription}
                   onChange={(e) => setEditCatDescription(e.target.value)}
                   placeholder="Descreva a estética, iluminação, paleta de cores ou conceito..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -1013,7 +1013,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                 )}
                 <div className="flex items-center gap-2 mb-2">
                   <label className="flex items-center gap-2 px-3 py-2 text-xs font-semibold bg-zinc-100 dark:bg-zinc-800 hover:bg-zinc-200 dark:hover:bg-zinc-700 text-zinc-700 dark:text-zinc-200 rounded-xl cursor-pointer transition-colors">
-                    {isProcessingEditCover ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-amber-600" />}
+                    {isProcessingEditCover ? <Loader2 className="w-4 h-4 animate-spin" /> : <UploadCloud className="w-4 h-4 text-sky-600" />}
                     <span>Fazer upload de nova capa</span>
                     <input
                       type="file"
@@ -1028,7 +1028,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                   value={editCatCoverUrl.startsWith('data:') ? '' : editCatCoverUrl}
                   onChange={(e) => setEditCatCoverUrl(e.target.value)}
                   placeholder="Ou cole a URL direta: https://images.unsplash.com/..."
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -1042,7 +1042,7 @@ export const CategoriesGalleryView: React.FC<CategoriesGalleryViewProps> = ({
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                  className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                 >
                   <Check className="w-4 h-4" />
                   <span>Salvar Alterações</span>

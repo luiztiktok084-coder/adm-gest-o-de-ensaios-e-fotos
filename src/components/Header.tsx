@@ -52,7 +52,7 @@ export const Header: React.FC<HeaderProps> = ({
           </button>
 
           <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-            <div className="w-8 sm:w-9 h-8 sm:h-9 rounded-xl bg-amber-600 flex items-center justify-center text-white shadow-xs shrink-0">
+            <div className="w-8 sm:w-9 h-8 sm:h-9 rounded-xl bg-sky-600 flex items-center justify-center text-white shadow-xs shrink-0">
               <Camera className="w-4 sm:w-5 h-4 sm:h-5" />
             </div>
             <div className="min-w-0">
@@ -61,7 +61,7 @@ export const Header: React.FC<HeaderProps> = ({
                   StudioPhoto
                 </span>
                 <span className="text-zinc-300 dark:text-zinc-700 text-xs hidden xs:inline">•</span>
-                <span className="text-[11px] sm:text-xs font-medium text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/60 px-1.5 sm:px-2 py-0.5 rounded-full border border-amber-200/60 dark:border-amber-900/60 truncate">
+                <span className="text-[11px] sm:text-xs font-medium text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/60 px-1.5 sm:px-2 py-0.5 rounded-full border border-sky-200/60 dark:border-sky-900/60 truncate">
                   Gestão & Vendas
                 </span>
               </div>
@@ -78,13 +78,13 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             type="button"
             onClick={handleOpenModal}
-            className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-medium border transition-colors bg-zinc-50 dark:bg-zinc-800/80 border-zinc-200 dark:border-zinc-700 hover:border-amber-400 dark:hover:border-amber-600 cursor-pointer shadow-2xs"
+            className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-medium border transition-colors bg-zinc-50 dark:bg-zinc-800/80 border-zinc-200 dark:border-zinc-700 hover:border-sky-400 dark:hover:border-sky-600 cursor-pointer shadow-2xs"
             title="Clique para alterar configurações da API Gemini"
           >
             <div className="flex items-center gap-1.5">
               <span
                 className={`w-2 h-2 rounded-full shrink-0 ${
-                  hasKey ? 'bg-emerald-500' : 'bg-amber-400'
+                  hasKey ? 'bg-emerald-500' : 'bg-sky-400'
                 }`}
               />
               <span className="text-zinc-700 dark:text-zinc-300 hidden sm:inline">
@@ -107,10 +107,10 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               type="button"
               onClick={onOpenBackupModal}
-              className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 text-xs font-medium text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/50 hover:bg-amber-100 dark:hover:bg-amber-900/60 rounded-xl transition-all cursor-pointer shadow-2xs"
+              className="flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 text-xs font-medium text-sky-700 dark:text-sky-400 bg-sky-50 dark:bg-sky-950/40 border border-sky-200 dark:border-sky-900/50 hover:bg-sky-100 dark:hover:bg-sky-900/60 rounded-xl transition-all cursor-pointer shadow-2xs"
               title="Backup Preventivo & Exportação JSON (Clientes e Seleções)"
             >
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+              <ShieldCheck className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
               <span className="hidden sm:inline">Backup JSON</span>
             </button>
           )}

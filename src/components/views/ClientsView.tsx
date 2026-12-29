@@ -52,9 +52,9 @@ const STATUS_BADGE_STYLES: Record<ClientStatus, { bg: string; text: string; bord
     border: 'border-zinc-300 dark:border-zinc-700',
   },
   'Aguardando seleção': {
-    bg: 'bg-amber-50 dark:bg-amber-950/60',
-    text: 'text-amber-700 dark:text-amber-300',
-    border: 'border-amber-200 dark:border-amber-800',
+    bg: 'bg-sky-50 dark:bg-sky-950/60',
+    text: 'text-sky-700 dark:text-sky-300',
+    border: 'border-sky-200 dark:border-sky-800',
   },
   Selecionado: {
     bg: 'bg-emerald-50 dark:bg-emerald-950/60',
@@ -679,7 +679,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
               }
               setIsCreateModalOpen(true);
             }}
-            className="flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl transition-all shadow-xs w-fit cursor-pointer"
+            className="flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl transition-all shadow-xs w-fit cursor-pointer"
           >
             <UserPlus className="w-4 h-4" />
             <span>Cadastrar Novo Cliente</span>
@@ -697,7 +697,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Buscar por nome, WhatsApp, e-mail ou ensaio..."
-              className="w-full pl-10 pr-4 py-2 text-xs sm:text-sm bg-zinc-50 dark:bg-zinc-800/80 border border-zinc-200 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+              className="w-full pl-10 pr-4 py-2 text-xs sm:text-sm bg-zinc-50 dark:bg-zinc-800/80 border border-zinc-200 dark:border-zinc-700 rounded-xl text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
             />
           </div>
 
@@ -750,17 +750,17 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
             onClick={() => setCategoryFilterTab('outro')}
             className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold transition-all shrink-0 cursor-pointer ${
               categoryFilterTab === 'outro'
-                ? 'bg-amber-500 text-zinc-950 shadow-md shadow-amber-500/20 ring-2 ring-amber-400/40'
-                : 'bg-amber-50 dark:bg-amber-950/40 hover:bg-amber-100 dark:hover:bg-amber-900/40 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60'
+                ? 'bg-sky-500 text-zinc-950 shadow-md shadow-sky-500/20 ring-2 ring-sky-400/40'
+                : 'bg-sky-50 dark:bg-sky-950/40 hover:bg-sky-100 dark:hover:bg-sky-900/40 text-sky-800 dark:text-sky-300 border border-sky-200 dark:border-sky-800/60'
             }`}
           >
-            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" />
+            <Star className="w-3.5 h-3.5 fill-sky-400 text-sky-500" />
             <span>Outro / Modelos Solicitados</span>
             <span
               className={`text-[10px] px-1.5 py-0.2 rounded-full font-black ${
                 categoryFilterTab === 'outro'
-                  ? 'bg-zinc-950 text-amber-400'
-                  : 'bg-amber-200 dark:bg-amber-800 text-amber-900 dark:text-amber-100'
+                  ? 'bg-zinc-950 text-sky-400'
+                  : 'bg-sky-200 dark:bg-sky-800 text-sky-900 dark:text-sky-100'
               }`}
             >
               {outroClientsCount}
@@ -820,7 +820,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
       {/* Clients Table / List */}
       {filteredClients.length === 0 ? (
         <div className="text-center py-14 px-4 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl space-y-3">
-          <div className="w-12 h-12 rounded-full bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center mx-auto">
+          <div className="w-12 h-12 rounded-full bg-sky-100 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center mx-auto">
             <Users className="w-6 h-6" />
           </div>
           <h3 className="text-base font-semibold text-zinc-800 dark:text-zinc-200">
@@ -844,14 +844,14 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                 key={client.id}
                 className={`p-5 sm:p-6 bg-white dark:bg-zinc-900 border rounded-2xl shadow-2xs transition-all flex flex-col gap-4.5 ${
                   isOutro
-                    ? 'border-amber-300 dark:border-amber-800/80 bg-gradient-to-r from-amber-50/20 via-transparent to-transparent'
-                    : 'border-zinc-200 dark:border-zinc-800 hover:border-amber-500/40'
+                    ? 'border-sky-300 dark:border-sky-800/80 bg-gradient-to-r from-sky-50/20 via-transparent to-transparent'
+                    : 'border-zinc-200 dark:border-zinc-800 hover:border-sky-500/40'
                 }`}
               >
                 {/* 1. Linha Superior: Identificação do Cliente, Status e Seletor Rápido */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3.5 border-b border-zinc-100 dark:border-zinc-800/80">
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-700 dark:text-amber-300 flex items-center justify-center font-bold text-sm shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-700 dark:text-sky-300 flex items-center justify-center font-bold text-sm shrink-0">
                       {client.name.substring(0, 2).toUpperCase()}
                     </div>
 
@@ -860,7 +860,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                         <button
                           type="button"
                           onClick={() => setClientToViewDetails(client)}
-                          className="text-base sm:text-lg font-bold text-zinc-900 dark:text-zinc-100 hover:text-amber-600 dark:hover:text-amber-400 transition-colors text-left cursor-pointer truncate"
+                          className="text-base sm:text-lg font-bold text-zinc-900 dark:text-zinc-100 hover:text-sky-600 dark:hover:text-sky-400 transition-colors text-left cursor-pointer truncate"
                           title="Clique para ver ficha completa e detalhes"
                         >
                           {client.name}
@@ -871,8 +871,8 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                           {client.status}
                         </span>
                         {isOutro && (
-                          <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700 flex items-center gap-1">
-                            <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" />
+                          <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-sky-500/10 text-sky-800 dark:text-sky-300 border border-sky-300 dark:border-sky-700 flex items-center gap-1">
+                            <Star className="w-3.5 h-3.5 fill-sky-400 text-sky-500" />
                             <span>Ensaio: Outro</span>
                           </span>
                         )}
@@ -905,7 +905,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                   {/* Linha 1: Ensaio e Categoria */}
                   <div className="p-3.5 rounded-xl bg-zinc-50/80 dark:bg-zinc-800/40 border border-zinc-200/70 dark:border-zinc-800/80 space-y-1.5">
                     <div className="flex items-center gap-1.5 text-zinc-500 dark:text-zinc-400 font-medium">
-                      <Camera className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+                      <Camera className="w-3.5 h-3.5 text-sky-500 shrink-0" />
                       <span className="text-[11px] uppercase tracking-wider font-semibold">Sessão Contratada</span>
                     </div>
                     <p className="font-bold text-zinc-900 dark:text-zinc-100 text-xs sm:text-sm leading-snug">
@@ -948,7 +948,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                       <span className="bg-white dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border border-zinc-200 dark:border-zinc-700 px-2 py-0.5 rounded-md font-semibold text-[11px]">
                         📸 {client.modelPhotoIds.length} fotos para seleção
                       </span>
-                      <span className="bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 px-2 py-0.5 rounded-md font-semibold text-[11px] border border-amber-200 dark:border-amber-800">
+                      <span className="bg-sky-50 dark:bg-sky-950/60 text-sky-800 dark:text-sky-300 px-2 py-0.5 rounded-md font-semibold text-[11px] border border-sky-200 dark:border-sky-800">
                         ✓ {client.chosenPhotoIds.length} escolhidas
                       </span>
                       {client.finalPhotos && client.finalPhotos.length > 0 && (
@@ -991,7 +991,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                       className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-200 bg-white dark:bg-zinc-800 hover:bg-zinc-50 dark:hover:bg-zinc-700 border border-zinc-200 dark:border-zinc-700 rounded-xl transition-all shadow-2xs cursor-pointer"
                       title="Copiar link da página de seleção do cliente"
                     >
-                      <Copy className="w-3.5 h-3.5 text-amber-500" />
+                      <Copy className="w-3.5 h-3.5 text-sky-500" />
                       <span>Copiar Link</span>
                     </button>
 
@@ -1026,17 +1026,17 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                       className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-zinc-800 dark:text-zinc-200 bg-zinc-100 hover:bg-zinc-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 border border-zinc-200 dark:border-zinc-700 rounded-xl transition-colors shadow-2xs cursor-pointer"
                       title="Ver dados cadastrais completos e detalhes do cliente"
                     >
-                      <Eye className="w-3.5 h-3.5 text-amber-500" />
+                      <Eye className="w-3.5 h-3.5 text-sky-500" />
                       <span>Ver Dados</span>
                     </button>
 
                     <button
                       type="button"
                       onClick={() => openEditClientModal(client)}
-                      className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-amber-700 dark:text-amber-300 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/60 dark:hover:bg-amber-900/60 border border-amber-200 dark:border-amber-800/80 rounded-xl transition-colors shadow-2xs cursor-pointer"
+                      className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-sky-700 dark:text-sky-300 bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/60 dark:hover:bg-sky-900/60 border border-sky-200 dark:border-sky-800/80 rounded-xl transition-colors shadow-2xs cursor-pointer"
                       title="Editar dados cadastrais e fotos vinculadas"
                     >
-                      <Pencil className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                      <Pencil className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />
                       <span>Editar</span>
                     </button>
 
@@ -1062,7 +1062,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
           <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl max-w-2xl w-full shadow-2xl overflow-hidden my-8 animate-in fade-in duration-150">
             <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
               <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <UserPlus className="w-5 h-5 text-amber-600" />
+                <UserPlus className="w-5 h-5 text-sky-600" />
                 Cadastrar Novo Cliente & Gerar Link de Seleção
               </h2>
               <button
@@ -1086,7 +1086,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Ex: Beatriz Lima"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -1099,7 +1099,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={whatsapp}
                     onChange={(e) => setWhatsapp(e.target.value)}
                     placeholder="Ex: 5511999998888"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
               </div>
@@ -1113,7 +1113,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Ex: cliente@email.com"
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -1128,7 +1128,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={contractedSession}
                     onChange={(e) => setContractedSession(e.target.value)}
                     placeholder="Ex: Ensaio Gestante Luxo (15 fotos)"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -1145,7 +1145,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                         .map((p) => p.id);
                       setSelectedModelPhotoIds(photosInCat);
                     }}
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   >
                     {categories.map((c) => (
                       <option key={c.id} value={c.id}>
@@ -1166,7 +1166,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     <button
                       type="button"
                       onClick={() => selectAllPhotosInCategory(selectedCategoryId)}
-                      className="text-xs text-amber-600 dark:text-amber-400 hover:underline font-medium cursor-pointer"
+                      className="text-xs text-sky-600 dark:text-sky-400 hover:underline font-medium cursor-pointer"
                     >
                       Selecionar todas da categoria
                     </button>
@@ -1182,7 +1182,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                         onClick={() => togglePhotoSelection(photo.id)}
                         className={`relative cursor-pointer rounded-lg overflow-hidden border transition-all ${
                           isChecked
-                            ? 'border-amber-500 ring-2 ring-amber-500/40'
+                            ? 'border-sky-500 ring-2 ring-sky-500/40'
                             : 'border-zinc-200 dark:border-zinc-800 opacity-70 hover:opacity-100'
                         }`}
                       >
@@ -1193,7 +1193,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                         />
                         <div className="absolute top-1.5 left-1.5">
                           {isChecked ? (
-                            <CheckSquare className="w-5 h-5 text-amber-500 bg-white rounded-xs shadow-xs" />
+                            <CheckSquare className="w-5 h-5 text-sky-500 bg-white rounded-xs shadow-xs" />
                           ) : (
                             <Square className="w-5 h-5 text-white/80 bg-black/40 rounded-xs" />
                           )}
@@ -1217,7 +1217,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                  className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                 >
                   <Check className="w-4 h-4" />
                   <span>Criar Cliente & Gerar Link</span>
@@ -1234,7 +1234,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
           <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-2xl max-w-2xl w-full shadow-2xl overflow-hidden my-8">
             <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-zinc-50/50 dark:bg-zinc-800/40">
               <h2 className="text-base font-semibold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-                <Pencil className="w-4 h-4 text-amber-600" />
+                <Pencil className="w-4 h-4 text-sky-600" />
                 Editar Dados do Cliente & Ensaio ({editingClient.name})
               </h2>
               <button
@@ -1258,7 +1258,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={editName}
                     onChange={(e) => setEditName(e.target.value)}
                     placeholder="Nome do cliente"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -1271,7 +1271,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={editWhatsapp}
                     onChange={(e) => setEditWhatsapp(e.target.value)}
                     placeholder="Ex: 5511999998888"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
               </div>
@@ -1285,7 +1285,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                   value={editEmail}
                   onChange={(e) => setEditEmail(e.target.value)}
                   placeholder="Ex: cliente@email.com"
-                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                  className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                 />
               </div>
 
@@ -1300,7 +1300,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={editContractedSession}
                     onChange={(e) => setEditContractedSession(e.target.value)}
                     placeholder="Ex: Ensaio Gestante Luxo (15 fotos)"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 focus:border-amber-500"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 focus:border-sky-500"
                   />
                 </div>
 
@@ -1311,7 +1311,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                   <select
                     value={editStatus}
                     onChange={(e) => setEditStatus(e.target.value as ClientStatus)}
-                    className="w-full px-3 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full px-3 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                   >
                     {ALL_STATUSES.map((st) => (
                       <option key={st} value={st}>
@@ -1330,7 +1330,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                   <select
                     value={editCategoryId}
                     onChange={(e) => setEditCategoryId(e.target.value)}
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20"
                   >
                     {categories.map((c) => (
                       <option key={c.id} value={c.id}>
@@ -1350,7 +1350,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     value={editToken}
                     onChange={(e) => setEditToken(e.target.value)}
                     placeholder="token-do-cliente"
-                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-amber-500/20 font-mono"
+                    className="w-full px-3.5 py-2.5 bg-zinc-50 dark:bg-zinc-800 border border-zinc-300 dark:border-zinc-700 rounded-xl text-xs sm:text-sm text-zinc-900 dark:text-zinc-100 focus:outline-hidden focus:ring-2 focus:ring-sky-500/20 font-mono"
                   />
                 </div>
               </div>
@@ -1365,7 +1365,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                     <button
                       type="button"
                       onClick={() => selectAllEditPhotosInCategory(editCategoryId)}
-                      className="text-xs text-amber-600 dark:text-amber-400 hover:underline font-medium cursor-pointer"
+                      className="text-xs text-sky-600 dark:text-sky-400 hover:underline font-medium cursor-pointer"
                     >
                       Selecionar todas da categoria
                     </button>
@@ -1381,7 +1381,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                         onClick={() => toggleEditPhotoSelection(photo.id)}
                         className={`relative cursor-pointer rounded-lg overflow-hidden border transition-all ${
                           isChecked
-                            ? 'border-amber-500 ring-2 ring-amber-500/40'
+                            ? 'border-sky-500 ring-2 ring-sky-500/40'
                             : 'border-zinc-200 dark:border-zinc-800 opacity-70 hover:opacity-100'
                         }`}
                       >
@@ -1392,7 +1392,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                         />
                         <div className="absolute top-1.5 left-1.5">
                           {isChecked ? (
-                            <CheckSquare className="w-5 h-5 text-amber-500 bg-white rounded-xs shadow-xs" />
+                            <CheckSquare className="w-5 h-5 text-sky-500 bg-white rounded-xs shadow-xs" />
                           ) : (
                             <Square className="w-5 h-5 text-white/80 bg-black/40 rounded-xs" />
                           )}
@@ -1416,7 +1416,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 text-xs font-semibold text-white bg-amber-600 hover:bg-amber-700 active:bg-amber-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
+                  className="px-5 py-2 text-xs font-semibold text-white bg-sky-600 hover:bg-sky-700 active:bg-sky-800 rounded-xl shadow-xs cursor-pointer flex items-center gap-1.5"
                 >
                   <Check className="w-4 h-4" />
                   <span>Salvar Alterações</span>
@@ -1432,9 +1432,9 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-xs p-4 overflow-y-auto">
           <div className="bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl max-w-3xl w-full shadow-2xl overflow-hidden my-8 animate-in fade-in zoom-in-95 duration-150">
             {/* Header */}
-            <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-gradient-to-r from-amber-500/10 via-zinc-50 dark:via-zinc-800/40 to-transparent">
+            <div className="flex items-center justify-between px-6 py-4 border-b border-zinc-100 dark:border-zinc-800 bg-gradient-to-r from-sky-500/10 via-zinc-50 dark:via-zinc-800/40 to-transparent">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-2xl bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center font-black text-lg">
+                <div className="w-10 h-10 rounded-2xl bg-sky-500/20 text-sky-600 dark:text-sky-400 flex items-center justify-center font-black text-lg">
                   {clientToViewDetails.name.charAt(0).toUpperCase()}
                 </div>
                 <div>
@@ -1443,7 +1443,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                       {clientToViewDetails.name}
                     </h2>
                     {isOutroClient(clientToViewDetails) && (
-                      <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-700 dark:text-amber-300 border border-amber-400/40">
+                      <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-sky-500/20 text-sky-700 dark:text-sky-300 border border-sky-400/40">
                         🌟 Ensaio Outro
                       </span>
                     )}
@@ -1491,7 +1491,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                 <div className="space-y-1">
                   <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider">E-mail</span>
                   <div className="flex items-center gap-2">
-                    <Mail className="w-3.5 h-3.5 text-amber-500" />
+                    <Mail className="w-3.5 h-3.5 text-sky-500" />
                     <span className="text-xs font-semibold text-zinc-800 dark:text-zinc-200 truncate">
                       {clientToViewDetails.email || 'Não informado'}
                     </span>
@@ -1590,7 +1590,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
               <div className="space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-700 dark:text-zinc-300 flex items-center gap-2">
-                    <Sparkles className="w-4 h-4 text-amber-500" />
+                    <Sparkles className="w-4 h-4 text-sky-500" />
                     <span>Fotos Modelo Escolhidas ({clientToViewDetails.chosenPhotoIds.length})</span>
                   </h3>
                   {clientToViewDetails.chosenPhotoIds.length > 0 && (
@@ -1610,7 +1610,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                           setClientToViewDetails(null);
                           onNavigate('chosen_photos');
                         }}
-                        className="text-xs font-bold text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1 cursor-pointer"
+                        className="text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1 cursor-pointer"
                       >
                         <span>Ir para aba Fotos Escolhidas</span>
                         <ChevronRight className="w-3.5 h-3.5" />
@@ -1673,11 +1673,11 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                                     navigator.clipboard.writeText(photo.prompt);
                                     showToast('Prompt de IA copiado!', 'success');
                                   }}
-                                  className="w-full text-left px-2 py-1 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg text-[10px] text-zinc-700 dark:text-zinc-300 hover:border-amber-500 transition-colors flex items-center justify-between gap-1 group cursor-pointer"
+                                  className="w-full text-left px-2 py-1 bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700 rounded-lg text-[10px] text-zinc-700 dark:text-zinc-300 hover:border-sky-500 transition-colors flex items-center justify-between gap-1 group cursor-pointer"
                                   title="Clique para copiar o prompt"
                                 >
                                   <span className="truncate font-mono">{photo.prompt}</span>
-                                  <Copy className="w-3 h-3 text-amber-500 shrink-0 group-hover:scale-110" />
+                                  <Copy className="w-3 h-3 text-sky-500 shrink-0 group-hover:scale-110" />
                                 </button>
                               </div>
                             )}
@@ -1691,11 +1691,11 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
 
               {/* Mensagem / Observações */}
               {clientToViewDetails.selectionNotes && (
-                <div className="p-4 bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 rounded-2xl space-y-1">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">
+                <div className="p-4 bg-sky-50 dark:bg-sky-950/30 border border-sky-200 dark:border-sky-800/60 rounded-2xl space-y-1">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-sky-800 dark:text-sky-300">
                     Observações do Cliente:
                   </span>
-                  <p className="text-xs text-amber-950 dark:text-amber-200 italic">
+                  <p className="text-xs text-sky-950 dark:text-sky-200 italic">
                     "{clientToViewDetails.selectionNotes}"
                   </p>
                 </div>
@@ -1714,7 +1714,7 @@ export const ClientsView: React.FC<ClientsViewProps> = ({
                   }}
                   className="px-3.5 py-2 text-xs font-semibold text-zinc-700 dark:text-zinc-300 bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 rounded-xl hover:bg-zinc-100 dark:hover:bg-zinc-700 transition-colors cursor-pointer flex items-center gap-1.5"
                 >
-                  <Pencil className="w-3.5 h-3.5 text-amber-500" />
+                  <Pencil className="w-3.5 h-3.5 text-sky-500" />
                   <span>Editar Cliente</span>
                 </button>
               </div>
